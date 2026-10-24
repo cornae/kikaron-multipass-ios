@@ -174,11 +174,23 @@ def icon_layer(icon):
     return tuple(int(v) for v in bg), icon.convert("RGBA")
 
 
+GLASS_DIR = os.path.join(ROOT, "kikaron", "icon-glass")
+
+
 def write_icon_bundle(rel, icon):
+    """The Liquid Glass bundle (iOS 26): kikaron/icon-glass/icon.json plus its SVG
+    layers, drawn on Apple's icon grid (the design: Kikaron's Liquid Glass icon
+    board, 2026-10-24). Without that folder, the old single-PNG bundle."""
     full = os.path.join(ROOT, rel)
     if os.path.isdir(full):
         shutil.rmtree(full)
     os.makedirs(os.path.join(full, "Assets"))
+    if os.path.isdir(GLASS_DIR):
+        shutil.copy(os.path.join(GLASS_DIR, "icon.json"), os.path.join(full, "icon.json"))
+        for f in sorted(os.listdir(GLASS_DIR)):
+            if f.endswith(".svg"):
+                shutil.copy(os.path.join(GLASS_DIR, f), os.path.join(full, "Assets", f))
+        return
     bg, layer = icon_layer(icon)
     layer.save(os.path.join(full, "Assets", "Multipass.png"), "PNG", optimize=False)
     srgb = "srgb:" + ",".join(f"{c / 255:.5f}" for c in bg) + ",1.00000"
@@ -206,6 +218,10 @@ def derive(icon_path):
         write_icon_bundle(d, icon)
     bg, layer = icon_layer(icon)
     mask = layer.getchannel("A") if layer.getpixel((4, 4))[3] == 0 else glyph_mask(icon)
+    if os.path.isdir(GLASS_DIR):
+        # The glass icon has no flat ground to lift the mark from: its silhouette
+        # (the cards, the photo and lines punched out) is kept beside the layers.
+        mask = Image.open(os.path.join(GLASS_DIR, "mask.png")).convert("L")
     mono = solid(mask)
     for d in MONO_ICONSETS:
         if os.path.isdir(os.path.join(ROOT, d)):
