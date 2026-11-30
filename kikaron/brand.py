@@ -239,6 +239,11 @@ def debrand(m, product=PRODUCT_NAME):
 
 
 def localizations():
+    # Launcher names belong to InfoPlist.strings. Feeding that second table
+    # to SwiftGen would nest the app's existing Localizations API.
+    replace("swiftgen-bwr.yml", "    - BitwardenResources/Localizations/en.lproj\n",
+            "    - BitwardenResources/Localizations/en.lproj/Localizable.strings\n"
+            "    - BitwardenResources/Localizations/en.lproj/Localizable.stringsdict\n")
     base = "BitwardenResources/Localizations"
     for lproj in sorted(os.listdir(p(base))):
         product = PRODUCT_NAMES.get(lproj.split('.')[0].split('-')[0], PRODUCT_NAME)
@@ -255,11 +260,11 @@ def localizations():
                 out = STRINGS_LINE.sub(lambda m: debrand(m, product), text)
             if lproj == "nl.lproj":
                 # The vault's own word in Dutch (Daniel, 2026-10-05): not
-                # "hoofdwachtwoord" but "Passess-wachtwoord", as the web
+                # "hoofdwachtwoord" but "Passen-wachtwoord", as the web
                 # vault says it (multipass/web in the Kikaron repo). Values
                 # only; a no-op once applied.
                 pat = DICT_STRING if name.endswith(".stringsdict") else STRINGS_LINE
-                out = pat.sub(lambda m: m.group(1) + MASTER_NL.sub("Passess-wachtwoord", m.group(2)) + m.group(3), out)
+                out = pat.sub(lambda m: m.group(1) + MASTER_NL.sub("Passen-wachtwoord", m.group(2)).replace("Passess-wachtwoord", "Passen-wachtwoord") + m.group(3), out)
             if out != text:
                 write(rel, out)
     replace("BitwardenShared/Core/Tools/Utilities/CredentialManagerFactory.swift",

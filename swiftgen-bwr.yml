@@ -8,7 +8,8 @@ fonts:
       publicAccess: true
 strings:
   inputs:
-    - BitwardenResources/Localizations/en.lproj
+    - BitwardenResources/Localizations/en.lproj/Localizable.strings
+    - BitwardenResources/Localizations/en.lproj/Localizable.stringsdict
   outputs:
     - templateName: structured-swift5
       output: Localizations.swift
