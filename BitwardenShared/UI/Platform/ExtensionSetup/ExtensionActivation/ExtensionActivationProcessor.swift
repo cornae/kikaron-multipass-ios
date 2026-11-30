@@ -55,6 +55,12 @@ class ExtensionActivationProcessor: StateProcessor<
         switch effect {
         case .appeared:
             await updateCredentialsInStore()
+            // Kikaron: AutoFill switched on in iOS Settings goes straight back
+            // there once the passwords are handed to iOS - no "You're all
+            // set!" page in between (Daniel, 2026-10-08: "unwanted screen").
+            if state.extensionType == .autofillExtension {
+                appExtensionDelegate?.didCancel()
+            }
         }
     }
 

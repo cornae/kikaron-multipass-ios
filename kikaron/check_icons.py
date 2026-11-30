@@ -53,7 +53,9 @@ def main():
             blob = git("hash-object", rel).strip()
             if blob in upstream:
                 bad.append(f"{rel} is upstream's {upstream[blob]}")
-            if ".icon/" in rel and not rel.endswith("/Assets/Multipass.png"):
+            glass = os.path.isdir(os.path.join(ROOT, "kikaron", "icon-glass"))
+            ours = rel.endswith("/Assets/Multipass.png") or (glass and rel.endswith(".svg"))
+            if ".icon/" in rel and not ours:
                 bad.append(f"{rel}: unexpected layer in an Icon Composer bundle")
     if bad:
         sys.exit("icon check FAILED - upstream artwork still shipped:\n  " + "\n  ".join(bad))

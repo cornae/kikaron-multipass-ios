@@ -59,12 +59,13 @@ def api(method, path, body=None):
 
 
 KEYCHAIN = os.path.expanduser(os.environ.get("SIGNING_KEYCHAIN",
-                                             "~/Library/Keychains/kikaron-signing.keychain-db"))
+                                             "~/Library/Keychains/login.keychain-db"))
 
 
 def keychain_serials():
     """Serials of Apple Distribution certs whose private key is in KEYCHAIN
-    (a keychain of our own, so codesign never waits on a GUI prompt)."""
+    (the login keychain since 2026-10-29: kikaron-signing's password was lost and,
+    in the search list, it made every Kikaron export stop on a password dialog)."""
     out = subprocess.run(["security", "find-certificate", "-a", "-c", "Apple Distribution", "-p", KEYCHAIN],
                          capture_output=True, text=True).stdout
     idents = subprocess.run(["security", "find-identity", "-v", "-p", "codesigning", KEYCHAIN],

@@ -32,11 +32,11 @@ endif
 
 export PATH := /opt/homebrew/bin:$(PATH)
 
-# Manual signing uses a keychain of its own (password in a 0600 file outside
-# the repo), so codesign never stops on a GUI "allow access" prompt.
-SIGNING_KEYCHAIN := $(HOME)/Library/Keychains/kikaron-signing.keychain-db
-SIGNING_KEYCHAIN_PASS := $(HOME)/.appstoreconnect/kikaron-signing.keychain-pass
-UNLOCK := if [ -f $(SIGNING_KEYCHAIN_PASS) ]; then security unlock-keychain -p "$$(cat $(SIGNING_KEYCHAIN_PASS))" $(SIGNING_KEYCHAIN); fi
+# Manual signing with the login keychain's Apple Distribution certificate, the
+# one every Kikaron app signs with (2026-10-29). The old kikaron-signing
+# keychain's password file no longer matched it, and in the search list its
+# locked key made every codesign on this Mac ask for that password.
+UNLOCK := true
 
 .PHONY: brand project profiles archive ipa upload clean
 
