@@ -3,7 +3,7 @@
 "AddFolder" = "Kausta lisamine";
 "AnErrorHasOccurred" = "Ilmnes tõrge.";
 "Back" = "Tagasi";
-"Bitwarden" = "Multipass";
+"Bitwarden" = "Pääsmed";
 "Cancel" = "Tühista";
 "Copy" = "Kopeeri";
 "CopyLicenseNumber" = "Kopeeri litsentsi number";
@@ -127,7 +127,7 @@
 "PasswordHint" = "Parooli vihje";
 "PasswordHintAlert" = "Oleme saatnud teile e-kirja teie peaparooli vihjega.";
 "PasswordOverrideAlert" = "Oled kindel, et soovid olemasolevat parooli asendada?";
-"PushNotificationAlert" = "Multipass hoiab teie vara automaatselt sünkroonituna tõukemärguannete abil. Parima kogemuse saamiseks valige tõukemärguannete lubamise küsimisel järgmisel hüpikaknal „Luba”.";
+"PushNotificationAlert" = "Pääsmed hoiab teie vara automaatselt sünkroonituna tõukemärguannete abil. Parima kogemuse saamiseks valige tõukemärguannete lubamise küsimisel järgmisel hüpikaknal „Luba”.";
 "Security" = "Turvalisus";
 "Select" = "Vali";
 "ItemUpdated" = "Kirje on uuendatud.";
@@ -143,7 +143,7 @@
 "UnlockWithOpticID" = "Avage Optic ID-ga";
 "UnlockWithPIN" = "Lukusta lahti PIN koodiga";
 "VerificationCode" = "Kinnituskood";
-"WebVault" = "Multipass veebihoidla";
+"WebVault" = "Pääsmed veebihoidla";
 "Items" = "Kirjet";
 "ExtensionActivated" = "Lisa on aktiveeritud!";
 "ItemsForUri" = "%1$@ kontoandmed";
@@ -197,7 +197,7 @@
 "EnvironmentSaved" = "The environment URLs have been saved.";
 "IdentityUrl" = "Identifitseerimise serveri URL";
 "SelfHostedEnvironment" = "Enda majutatud keskkond";
-"SelfHostedEnvironmentFooter" = "Sisesta baas URL, kus sinu või ettevõtte majutatud Multipass asub.";
+"SelfHostedEnvironmentFooter" = "Sisesta baas URL, kus sinu või ettevõtte majutatud Pääsmed asub.";
 "ServerUrl" = "Serveri URL";
 "WebVaultUrl" = "Veebihoidla serveri URL";
 "CustomFields" = "Kohandatud väljad";
@@ -301,7 +301,7 @@
 "AutofillTurnOn2" = "2. Puudutage „Paroolid”";
 "AutofillTurnOn3" = "3. Puudutage „Paroolide automaattäide”";
 "AutofillTurnOn4" = "4. Lülita AutoFill sisse";
-"AutofillTurnOn5" = "5. Valige „Multipass”";
+"AutofillTurnOn5" = "5. Valige „Pääsmed”";
 "PasswordAutofill" = "Parooli automaattäide";
 "BitwardenAutofillAlert2" = "Lihtsaim viis uute sisselogimiste lisamiseks oma varasse on Multipassi paroolide automaattäite laienduse kasutamine. Lisateavet Multipassi paroolide automaattäite laienduse kasutamise kohta saate, kui liikuge ekraanile „Seaded”.";
 "InvalidEmail" = "Vigane e-posti aadress.";
@@ -561,7 +561,7 @@
 "RequestsDeclined" = "Taotlused on tagasi lükatud";
 "NoPendingRequests" = "Ootel taotlused puuduvad";
 "Language" = "Keel";
-"LanguageChangeXDescription" = "Rakenduse keel muudeti %1$@-ks. Muudatuste rakendamiseks taaskäivita Multipass";
+"LanguageChangeXDescription" = "Rakenduse keel muudeti %1$@-ks. Muudatuste rakendamiseks taaskäivita Pääsmed";
 "LanguageChangeRequiresAppRestart" = "Keele muutmiseks on vajalik rakenduse taaskäivitamine";
 "DefaultSystem" = "Vaikeväärtus (süsteem)";
 "Important" = "Tähtis";
@@ -672,7 +672,7 @@
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "Lisateave turvaliste sisselogimismandaatide genereerimise kohta juhendatud ringkäiguga.";
 "ExportVaultFilePwProtectInfo" = "See eksporditav fail on parooliga kaitstud ja nõuab dekrüpteerimiseks parooli.";
 "IntroCarouselPage1Title" = "Turvalisus on esikohal";
-"IntroCarouselPage1Message" = "Salvestage sisselogimised, kaardid ja identiteedid oma turvalisse varasse. Multipass kasutab nullteadmuspõhist otspunktkrüptimist, et kaitsta teie jaoks olulist.";
+"IntroCarouselPage1Message" = "Salvestage sisselogimised, kaardid ja identiteedid oma turvalisse varasse. Pääsmed kasutab nullteadmuspõhist otspunktkrüptimist, et kaitsta teie jaoks olulist.";
 "IntroCarouselPage2Title" = "Kiire ja lihtne sisselogimine";
 "IntroCarouselPage2Message" = "Seadistage biomeetriline avamine ja automaattäide, et logida oma kontodesse sisse ilma ühtegi tähte tippimata.";
 "IntroCarouselPage3Title" = "Tõstke oma sisselogimised uuele tasemele";
@@ -711,7 +711,7 @@
 "MasterPasswordRequired" = "Ülemparool (kohustuslik)";
 "RetypeMasterPasswordRequired" = "Sisesta ülemparool uuesti (kohustuslik)";
 "RetypeNewMasterPasswordRequired" = "Sisestage uus peaparool uuesti (nõutav)";
-"BitwardenCannotResetALostOrForgottenMasterPassword" = "Multipass ei saa kaotatud või unustatud peaparooli lähtestada.";
+"BitwardenCannotResetALostOrForgottenMasterPassword" = "Pääsmed ei saa kaotatud või unustatud peaparooli lähtestada.";
 "LearnAboutWaysToPreventAccountLockout" = "Lisateave konto lukustumise vältimise viiside kohta";
 "RestartRegistration" = "Alusta registreerimist uuesti";
 "Expired" = "Aegunud";
@@ -729,8 +729,8 @@
 "ErrorConnectingWithTheDuoServiceUseADifferentTwoStepLoginMethodOrContactDuoForAssistance" = "Duo teenustega ühendamine ebaõnnestus. Kasuta teist kahe-astmelise sisselogimise meetodit või kontakteeru Duoga.";
 "ThePreAuthUrlsCouldNotBeLoadedToStartTheAccountCreation" = "Konto loomise alustamiseks ei õnnestunud eelautentimise URL-e laadida.";
 "FromYourDeviceSettingsToggleOnAutoFillPasswordsAndPasskeys" = "Seadme seadetes **lülitage sisse paroolide ja pääsukoodide automaattäide.**";
-"ToggleOffICloudToMakeBitwardenYourDefaultAutoFillSource" = "**Lülitage iCloudi võtmehoidla välja**, et muuta Multipass oma vaikimisi automaattäite allikaks.";
-"ToggleOnBitwardenToUseYourSavedPasswordsToLogIntoYourAccounts" = "**Lülitage Multipass sisse**, et kasutada oma salvestatud paroole kontodesse sisselogimiseks.";
+"ToggleOffICloudToMakeBitwardenYourDefaultAutoFillSource" = "**Lülitage iCloudi võtmehoidla välja**, et muuta Pääsmed oma vaikimisi automaattäite allikaks.";
+"ToggleOnBitwardenToUseYourSavedPasswordsToLogIntoYourAccounts" = "**Lülitage Pääsmed sisse**, et kasutada oma salvestatud paroole kontodesse sisselogimiseks.";
 "TurnOnAutoFill" = "Lülita automaattäide sisse";
 "UseAutoFillToLogIntoYourAccountsWithASingleTap" = "Kasutage oma kontodesse sisselogimiseks ühe puudutusega automaattäidet.";
 "NeedHelpCheckOutAutofillHelp" = "Vajate abi? Vaadake **[automaattäite abi](%1$@)**";
@@ -740,7 +740,7 @@
 "ContinueToBitwarden" = "Jätka Multipassiga";
 "BackToSettings" = "Tagasi seadetesse";
 "YoureAllSet" = "Kõik on valmis!";
-"AutoFillActivatedDescriptionLong" = "Nüüd saate kasutada automaattäidet, et logida salvestatud paroolidega rakendustesse ja veebisaitidesse. Nüüd saate uurida kõike muud, mida Multipass pakub.";
+"AutoFillActivatedDescriptionLong" = "Nüüd saate kasutada automaattäidet, et logida salvestatud paroolidega rakendustesse ja veebisaitidesse. Nüüd saate uurida kõike muud, mida Pääsmed pakub.";
 "GetStarted" = "Alustamine";
 "Dismiss" = "Loobu";
 "SaveAndProtectYourData" = "Salvestage ja kaitske oma andmeid";
@@ -888,7 +888,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "Lubage ajutine logimine, et koguda ja uurida logisid kohapeal. Kui see on lubatud, võidakse logida rakenduse olekuid ja võrgupäringuid – kunagi tundlikke varateavet.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "Alustamiseks määrake logimise kestus. Logimine lülitub pärast seda perioodi automaatselt välja, andes teile aega tegevuste jäädvustamiseks probleemide taasesitamise ajal.";
 "LoggingDuration" = "Logimise kestus";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Logid kustutatakse automaatselt 30 päeva pärast. Multipass pääseb teie logiandmetele juurde ainult siis, kui te neid jagate.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Logid kustutatakse automaatselt 30 päeva pärast. Pääsmed pääseb teie logiandmetele juurde ainult siis, kui te neid jagate.";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "Lisateabe saamiseks selle kohta, mida logitakse ja mida mitte, külastage **[Bitwardeni abikeskust](%1$@)**.";
 "ShowMore" = "Näita rohkem";
 "ShowLess" = "Näita vähem";
@@ -942,7 +942,7 @@
 "LastEdited" = "Viimati muudetud: %1$@";
 "PasswordLastUpdated" = "Parooli viimane uuendus: %1$@";
 "DecryptionError" = "Viga dekrüpteerimisel";
-"BitwardenCouldNotDecryptThisVaultItemDescriptionLong" = "Multipass ei suutnud seda varahoidla üksust dekrüptida. Täiendavate andmekadude vältimiseks kopeerige ja jagage see veaaruandlus klienditoega.";
+"BitwardenCouldNotDecryptThisVaultItemDescriptionLong" = "Pääsmed ei suutnud seda varahoidla üksust dekrüptida. Täiendavate andmekadude vältimiseks kopeerige ja jagage see veaaruandlus klienditoega.";
 "CopyErrorReport" = "Kopeeri veaaruandlus";
 "ErrorCannotDecrypt" = "[viga: dekrüptimine ebaõnnestus]";
 "AccountsSyncedFromBitwardenApp" = "Bitwardeni rakendusest sünkroonitud kontod";
@@ -1016,7 +1016,7 @@
 "SelectAccount" = "Vali konto";
 /* The header for the account switcher sheet. This is always plural (maximally so) if applicable regardless of the number of accounts being displayed. */
 "Accounts" = "Kontod";
-"UriMatchDetectionControlsHowBitwardenIdentifiesAutofillSuggestions" = "URI vaste tuvastamine kontrollib, kuidas Multipass tuvastab, kus pakkuda automaatse täitmise soovitusi.";
+"UriMatchDetectionControlsHowBitwardenIdentifiesAutofillSuggestions" = "URI vaste tuvastamine kontrollib, kuidas Pääsmed tuvastab, kus pakkuda automaatse täitmise soovitusi.";
 "StartsWithIsAnAdvancedOptionWithIncreasedRiskOfExposingCredentials" = "„Algab sõnaga” on täpsem valik, millega kaasneb suurem risk mandaatide paljastamiseks.";
 "RegularExpressionIsAnAdvancedOptionWithIncreasedRiskOfExposingCredentials" = "„Regulaaravaldis” on täpsem valik, millega kaasneb vale kasutamise korral suurem risk mandaatide paljastamiseks.";
 "StartsWithAdvanced" = "Algab sõnaga (täpsem)";
@@ -1101,7 +1101,7 @@
 "MasterPasswordUnlockCleared" = "masterPasswordUnlock tühjendatud.";
 "SsoCookiesCleared" = "SSO-küpsised tühjendatud";
 "YourRequestWasInterruptedBecauseTheAppNeededToReAuthenticatePleaseTryAgain" = "Teie päring katkestati, kuna rakendus vajas uuesti autentimist. Palun proovige uuesti.";
-"AutofillWithBitwardenDescriptionLong" = "Multipass võib teile rakendustesse ja veebisaitidesse sisselogimisel soovitada teie paroole ja muid mandaate.";
+"AutofillWithBitwardenDescriptionLong" = "Pääsmed võib teile rakendustesse ja veebisaitidesse sisselogimisel soovitada teie paroole ja muid mandaate.";
 "LearnMoreAboutAutofill" = "Lisateave automaattäite kohta";
 "TurnOnNow" = "Lülita kohe sisse";
 "AcceptTransfer" = "Nõustu üleandmisega";

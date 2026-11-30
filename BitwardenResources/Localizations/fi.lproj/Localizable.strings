@@ -3,7 +3,7 @@
 "AddFolder" = "Lisää kansio";
 "AnErrorHasOccurred" = "Tapahtui virhe.";
 "Back" = "Takaisin";
-"Bitwarden" = "Multipass";
+"Bitwarden" = "Passit";
 "Cancel" = "Peruuta";
 "Copy" = "Kopioi";
 "CopyLicenseNumber" = "Kopioi ajokortin numero";
@@ -98,7 +98,7 @@
 "ExtensionReady" = "Olet valmis kirjautumaan!";
 "ExtensionSetup" = "Kirjautumistietosi ovat nyt helposti saatavilla Safarista, Chromesta ja muista tuetuista sovelluksista.";
 "ExtensionSetup2" = "Löydät Multipassin Safarista ja Chromesta jakokuvaketta käyttäen (vihje: vieritä valikon alimmaista riviä oikealle).";
-"ExtensionTapIcon" = "Avaa laajennus napauttamalla valikon Multipass-kuvaketta.";
+"ExtensionTapIcon" = "Avaa laajennus napauttamalla valikon Passit-kuvaketta.";
 "ExtensionTurnOn" = "Ottaaksesi Multipassin käyttöön Safarissa ja muissa sovelluksissa, paina valikon alarivin \"Lisää\"-kuvaketta.";
 "Favorite" = "Suosikki";
 "Fingerprint" = "Sormenjälki";
@@ -127,7 +127,7 @@
 "PasswordHint" = "Salasanavihje";
 "PasswordHintAlert" = "Lähetimme pääsalasanavihjeesi sähköpostiisi.";
 "PasswordOverrideAlert" = "Haluatko varmasti korvata nykyisen salasanan?";
-"PushNotificationAlert" = "Multipass pitää holvisi automaattisesti synkronoituna push-ilmoitusten avulla. Parhaan mahdollisen kokemuksen takaamiseksi, valitse \"Salli\", kun sinua pyydetään sallimaan push-ilmoitukset.";
+"PushNotificationAlert" = "Passit pitää holvisi automaattisesti synkronoituna push-ilmoitusten avulla. Parhaan mahdollisen kokemuksen takaamiseksi, valitse \"Salli\", kun sinua pyydetään sallimaan push-ilmoitukset.";
 "Security" = "Suojaus";
 "Select" = "Valitse";
 "ItemUpdated" = "Kohde tallennettiin";
@@ -143,7 +143,7 @@
 "UnlockWithOpticID" = "Avaa Optic ID:llä";
 "UnlockWithPIN" = "Avaus PIN-koodilla";
 "VerificationCode" = "Todennuskoodi";
-"WebVault" = "Multipass Verkkoholvi";
+"WebVault" = "Passit Verkkoholvi";
 "Items" = "Kohteet";
 "ExtensionActivated" = "Laajennus aktivoitu!";
 "ItemsForUri" = "Kohteet osoitteelle \"%1$@\"";
@@ -197,7 +197,7 @@
 "EnvironmentSaved" = "Palvelinympäristön URL-osoitteet tallennettiin.";
 "IdentityUrl" = "Henkilöllisyyspalvelimen URL";
 "SelfHostedEnvironment" = "Itse ylläpidetty palvelinympäristö";
-"SelfHostedEnvironmentFooter" = "Määritä omassa palvelinympäristössäsi suoritettavan Multipass-asennuksen pääverkkotunnus.";
+"SelfHostedEnvironmentFooter" = "Määritä omassa palvelinympäristössäsi suoritettavan Passit-asennuksen pääverkkotunnus.";
 "ServerUrl" = "Palvelimen URL";
 "WebVaultUrl" = "Verkkoholvipalvelimen URL";
 "CustomFields" = "Lisäkentät";
@@ -301,7 +301,7 @@
 "AutofillTurnOn2" = "2. Napauta \"Salasanat\"";
 "AutofillTurnOn3" = "3. Napauta \"Automaattitäytä salasanat\"";
 "AutofillTurnOn4" = "4. Kytke automaattinen täyttö käyttöön";
-"AutofillTurnOn5" = "5. Valitse \"Multipass\"";
+"AutofillTurnOn5" = "5. Valitse \"Passit\"";
 "PasswordAutofill" = "Salasanan automaattitäyttö";
 "BitwardenAutofillAlert2" = "Helpoiten lisäät uusia kirjautumistietoja holviisi Multipassin salasanojen automaattitäytön laajennuksella. Asetuksista löydät lisätietoja laajennuksen käytöstä.";
 "InvalidEmail" = "Virheellinen sähköpostiosoite.";
@@ -630,9 +630,9 @@
 "TwoStepLoginDescriptionLong" = "Paranna tilisi suojausta määrittämällä kaksivaiheinen kirjautuminen Multipassin verkkosovelluksessa.";
 "YouCanImportDataToYourVaultOnX" = "Voit tuoda tietoja holviisi osoitteessa %1$@.";
 "PrivacyPolicyDescriptionLong" = "Tutustu tietosuojakäytäntöömme osoitteessa bitwarden.com.";
-"ExploreMoreFeaturesOfYourBitwardenAccountOnTheWebApp" = "Tutustu Multipass-tilisi muihin omimaisuuksiin verkkosovelluksessa.";
+"ExploreMoreFeaturesOfYourBitwardenAccountOnTheWebApp" = "Tutustu Passit-tilisi muihin omimaisuuksiin verkkosovelluksessa.";
 "LearnAboutOrganizationsDescriptionLong" = "Bitwarden mahdollistaa holvisi sisällön jakamisen organisaation avulla. Lue lisää osoitteesta bitwarden.com.";
-"RateAppDescriptionLong" = "Auta muita selvittämään sopiiko Multipass heille. Arvioi se sovelluskaupassa nyt.";
+"RateAppDescriptionLong" = "Auta muita selvittämään sopiiko Passit heille. Arvioi se sovelluskaupassa nyt.";
 "CreatedX" = "Luotu %1$@";
 "YourOrganizationPermissionsWereUpdatedRequeringYouToSetAMasterPassword" = "Organisaatiosi käyttöoikeuksia muutettiin ja tämän seurauksena sinun on asetettava pääsalasana.";
 "YourOrganizationRequiresYouToSetAMasterPassword" = "Organisaatiosi edellyttää, että asetat pääsalasanan.";
@@ -672,7 +672,7 @@
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "Tutustu opastetusti turvallisten kirjautumistietojen luontiin.";
 "ExportVaultFilePwProtectInfo" = "Tämä vientitiedosto suojataan salauksen purkuun tarvittavalla salasanalla.";
 "IntroCarouselPage1Title" = "Tietoturva etusijalla";
-"IntroCarouselPage1Message" = "Tallenna kirjautumistiedot, kortit and henkilöllisyydet suojattuun holviisi. Multipass suojaa tärkeät tietosi nollatieto päästä pähän -salauksella.";
+"IntroCarouselPage1Message" = "Tallenna kirjautumistiedot, kortit and henkilöllisyydet suojattuun holviisi. Passit suojaa tärkeät tietosi nollatieto päästä pähän -salauksella.";
 "IntroCarouselPage2Title" = "Nopea ja helppo kirjautuminen";
 "IntroCarouselPage2Message" = "Määritä biometrinen avaus ja automaattitäyttö kirjautuaksesi tileillesi kirjoittamatta yhtään kirjainta.";
 "IntroCarouselPage3Title" = "Nosta kirjautumisesi uudelle tasolle";
@@ -711,7 +711,7 @@
 "MasterPasswordRequired" = "Pääsalasana (pakollinen)";
 "RetypeMasterPasswordRequired" = "Kirjoita pääsalasana uudelleen (pakollinen)";
 "RetypeNewMasterPasswordRequired" = "Toista pääsalasana (pakollinen)";
-"BitwardenCannotResetALostOrForgottenMasterPassword" = "Multipass ei voi nollata kadonnutta tai unohtunutta pääsalasanaa.";
+"BitwardenCannotResetALostOrForgottenMasterPassword" = "Passit ei voi nollata kadonnutta tai unohtunutta pääsalasanaa.";
 "LearnAboutWaysToPreventAccountLockout" = "Lue tavoista joilla voit välttyä tilin menetykseltä";
 "RestartRegistration" = "Aloita rekisteröityminen alusta";
 "Expired" = "Erääntynyt";
@@ -730,7 +730,7 @@
 "ThePreAuthUrlsCouldNotBeLoadedToStartTheAccountCreation" = "Pre Auth URL-osoitteita ei voitu ladata tilin luonnin aloittamiseksi.";
 "FromYourDeviceSettingsToggleOnAutoFillPasswordsAndPasskeys" = "Kytke laitteesi asetuksista käyttöön **Täytä salasanat ja pääsyavaimet automaattisesti**.";
 "ToggleOffICloudToMakeBitwardenYourDefaultAutoFillSource" = "**Poista iCloud Keychain käytöstä** tehdäksesi Multipassista automaattisen täytön oletuslähteen.";
-"ToggleOnBitwardenToUseYourSavedPasswordsToLogIntoYourAccounts" = "**Ota Multipass käyttöön** kirjautuaksesi tileillesi tallennetuilla salasanoillasi.";
+"ToggleOnBitwardenToUseYourSavedPasswordsToLogIntoYourAccounts" = "**Ota Passit käyttöön** kirjautuaksesi tileillesi tallennetuilla salasanoillasi.";
 "TurnOnAutoFill" = "Ota automaattitäyttö käyttöön";
 "UseAutoFillToLogIntoYourAccountsWithASingleTap" = "Automaattitäytön avulla kirjaudut tileillesi yhdellä napautuksella.";
 "NeedHelpCheckOutAutofillHelp" = "Tarvitsetko apua? Tutustu **[automaattitäytön ohjeisiin](%1$@)**";
@@ -789,7 +789,7 @@
 "YoullDeleteThisFileAfterImportIsComplete" = "Poistat tämän tiedoston, kun tuonti on valmis.";
 "NeedHelpCheckOutImportHelp" = "Tarvitsetko apua? Tutustu **[tuontiohjeisiin](%1$@)**";
 "OnYourComputerOpenANewBrowserTabAndGoTo" = "Avaa tietokoneellasi uusi selainvälilehti ja **mene osoitteeseen %1$@**.";
-"LogInToTheBitwardenWebApp" = "**Kirjaudu Multipass-verkkosovellukseen.**";
+"LogInToTheBitwardenWebApp" = "**Kirjaudu Passit-verkkosovellukseen.**";
 "ImportLoginsToBitwarden" = "Tuo kirjautumistietoja Multipassiin";
 "InTheBitwardenNavigationFindTheToolsOptionAndSelectImportData" = "Etsi Multipassin valikosta **Työkalut-vaihtoehto** ja **valitse Tuo tiedot.**";
 "FillOutTheFormAndImportYourSavedPasswordFile" = "Täytä lomake ja **tuo tallennettu salasanatiedostosi.**";
@@ -818,7 +818,7 @@
 "NoAccountFoundPleaseLogInAgainIfYouContinueToSeeThisError" = "Tiliä ei löytynyt. Kirjaudu sisään uudelleen, jos tämä virhe toistuu.";
 "ImportError" = "Tuontivirhe";
 "NoLoginsWereImported" = "Kirjautumistietoja ei tuotu";
-"ThisIsNotARecognizedServerDescriptionLong" = "Tätä ei tunnistettu Multipass-palvelimeksi. Tarkista tiedot palveluntarjoajaltasi tai päivitä palvelimesi.";
+"ThisIsNotARecognizedServerDescriptionLong" = "Tätä ei tunnistettu Passit-palvelimeksi. Tarkista tiedot palveluntarjoajaltasi tai päivitä palvelimesi.";
 "LoginsImported" = "Kirjautumistiedot tuotiin";
 "RememberToDeleteYourImportedPasswordFileFromYourComputer" = "Muista poistaa tuotu salasanatiedosto tietokoneeltasi.";
 "SomethingWentWrong" = "Jokin meni pieleen";
@@ -888,7 +888,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "Aktivoi tilapäinen lokikirjaus paikallista tallennusta ja tarkastelua varten. Kun käytössä, sovelluksen tilat ja verkkopyynnöt saatetaan kirjata – ei koskaan arkaluonteisia holvin tietoja.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "Aloita asettamalla kirjauksen kesto. Kirjaus päättyy automaattisesti tämän ajan kuluttua, antaen sinulla aikaa mahdollisten ongelmien toistoon ja niihin johtaneiden tapahtumien tallennukseen.";
 "LoggingDuration" = "Lokikirjauksen kesto";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Lokitiedot poistetaan automaattisesti 30 päivän kuluttua. Multipass voi tarkastella lokitietojasi vain, jos jaat ne.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Lokitiedot poistetaan automaattisesti 30 päivän kuluttua. Passit voi tarkastella lokitietojasi vain, jos jaat ne.";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "Näet lokiin kirjatattavat tiedot **[Bitwardenin tukikeskuksesta](%1$@)**.";
 "ShowMore" = "Näytä enemmän";
 "ShowLess" = "Näytä vähemmän";
@@ -942,7 +942,7 @@
 "LastEdited" = "Viimeksi muokattu: %1$@";
 "PasswordLastUpdated" = "Salasana vaihdettiin: %1$@";
 "DecryptionError" = "Virhe salauksen purussa";
-"BitwardenCouldNotDecryptThisVaultItemDescriptionLong" = "Multipass ei pystynyt purkamaan tämän holvin kohteen salausta. Kopioi ja jaa tämä virheilmoitus asiakastuelle välttääksesi lisätietojen menetyksen.";
+"BitwardenCouldNotDecryptThisVaultItemDescriptionLong" = "Passit ei pystynyt purkamaan tämän holvin kohteen salausta. Kopioi ja jaa tämä virheilmoitus asiakastuelle välttääksesi lisätietojen menetyksen.";
 "CopyErrorReport" = "Kopioi virheilmoitus";
 "ErrorCannotDecrypt" = "[virhe: salausta ei voi purkaa]";
 "AccountsSyncedFromBitwardenApp" = "Tilit synkronoitu Bitwarden-sovelluksesta";
@@ -1000,7 +1000,7 @@
 "Skip" = "Ohita";
 "Steam" = "Steam";
 "StoreAllOfYourLoginsAndSyncVerificationCodesDirectlyWithTheAuthenticatorApp" = "Varastoi kaikki kirjautumistietosi ja synkronoi vahvistuskoodit suoraan todentajasovelluksella.";
-"SyncWithBrowserDescriptionLong" = "Yhdistääksesi %1$@:iin, synkronoi oletusselaimesi Multipass-mobiilisovelluksen kanssa. Kun selaimesi avautuu, suorita kirjautuminen loppuun, jos sitä pyydetään. Synkronoinnin valmistuttua palaat tähän sovellukseen.";
+"SyncWithBrowserDescriptionLong" = "Yhdistääksesi %1$@:iin, synkronoi oletusselaimesi Passit-mobiilisovelluksen kanssa. Kun selaimesi avautuu, suorita kirjautuminen loppuun, jos sitä pyydetään. Synkronoinnin valmistuttua palaat tähän sovellukseen.";
 "SyncWithBitwardenApp" = "Synkronoi Bitwarden-sovelluksen kanssa";
 "SyncWithBrowser" = "Synkronoi selaimen kanssa";
 "SyncWithTheBitwardenApp" = "Synkronoi Bitwarden-sovelluksen kanssa";
@@ -1016,7 +1016,7 @@
 "SelectAccount" = "Valitse tili";
 /* The header for the account switcher sheet. This is always plural (maximally so) if applicable regardless of the number of accounts being displayed. */
 "Accounts" = "Tilit";
-"UriMatchDetectionControlsHowBitwardenIdentifiesAutofillSuggestions" = "URI-osoitteen vastaavuuden tunnistus ohjaa, miten Multipass tunnistaa automaattisen täytön ehdotukset.";
+"UriMatchDetectionControlsHowBitwardenIdentifiesAutofillSuggestions" = "URI-osoitteen vastaavuuden tunnistus ohjaa, miten Passit tunnistaa automaattisen täytön ehdotukset.";
 "StartsWithIsAnAdvancedOptionWithIncreasedRiskOfExposingCredentials" = "“Alkaa” on edistynyt vaihtoehto, joka lisää tunnistetietojen paljastumisen riskiä.";
 "RegularExpressionIsAnAdvancedOptionWithIncreasedRiskOfExposingCredentials" = "“Säännöllinen lauseke” on edistynyt vaihtoehto, joka lisää tunnistetietojen paljastumisen riskiä, jos sitä käytetään väärin.";
 "StartsWithAdvanced" = "Alkaa (edistynyt)";
@@ -1043,7 +1043,7 @@
 "ContactYourAdminToRegainAccess" = "Ota yhteyttä ylläpitäjään saadaksesi pääsyn takaisin.";
 "LeaveX" = "Poistu %1$@";
 "YouLeftTheOrganization" = "Poistuit organisaatiosta";
-"ItemTransferRequiresMainAppDescriptionLong" = "Organisaatio pyytää omistajuutta henkilökohtaisista kohteistasi. Avaa pää-Multipass-sovellus tarkistaaksesi ja suorittaaksesi tämän pyynnön.";
+"ItemTransferRequiresMainAppDescriptionLong" = "Organisaatio pyytää omistajuutta henkilökohtaisista kohteistasi. Avaa pää-Passit-sovellus tarkistaaksesi ja suorittaaksesi tämän pyynnön.";
 "ThisSettingIsManagedByYourOrganization" = "Organisaatiosi hallitsee tätä asetusta.";
 "YourOrganizationHasSetTheMaximumSessionTimeoutToX" = "Organisaatiosi on asettanut istunnon enimmäisajan aikakatkaisuksi %1$@.";
 "YourOrganizationHasSetTheDefaultSessionTimeoutToNever" = "Organisaatiosi on asettanut istunnon oletusajan aikakatkaisuksi ei koskaan.";
@@ -1101,7 +1101,7 @@
 "MasterPasswordUnlockCleared" = "masterPasswordUnlock tyhjennetty.";
 "SsoCookiesCleared" = "SSO-evästeet tyhjennetty";
 "YourRequestWasInterruptedBecauseTheAppNeededToReAuthenticatePleaseTryAgain" = "Pyyntösi keskeytettiin, koska sovellus tarvitsi uudelleen todennusta. Yritä uudelleen.";
-"AutofillWithBitwardenDescriptionLong" = "Multipass voi ehdottaa salasanojasi ja muita tunnistetietojasi, kun kirjaudut sovelluksiin ja verkkosivustoille.";
+"AutofillWithBitwardenDescriptionLong" = "Passit voi ehdottaa salasanojasi ja muita tunnistetietojasi, kun kirjaudut sovelluksiin ja verkkosivustoille.";
 "LearnMoreAboutAutofill" = "Lue lisää automaattisesta täytöstä";
 "TurnOnNow" = "Ota käyttöön nyt";
 "AcceptTransfer" = "Hyväksy siirto";

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Apply the Kikaron Multipass branding to a checkout of bitwarden/ios.
+"""Apply the Kikaron Pass branding to a checkout of bitwarden/ios.
 
 Run through kikaron/brand.sh. Every edit is either a plist/strings
 transformation or an exact-text replacement that is skipped when already
@@ -16,8 +16,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TEAM_ID = os.environ.get("TEAM_ID", "MS3X6X39RW")
 BUNDLE_ID = os.environ.get("BUNDLE_ID", "com.kikaron.multipass")
 APP_GROUP = "group." + BUNDLE_ID
-STORE_NAME = os.environ.get("STORE_NAME", "Kikaron Multipass")
-PRODUCT_NAME = os.environ.get("PRODUCT_NAME", "Multipass")
+STORE_NAME = os.environ.get("STORE_NAME", "Kikaron Pass")
+PRODUCT_NAME = os.environ.get("PRODUCT_NAME", "Passess")
+PRODUCT_NAMES = {'en': 'Passess', 'nl': 'Passen', 'de': 'Pässe', 'fr': 'Pass', 'es': 'Pases', 'it': 'Pass', 'pt': 'Passes', 'da': 'Pas', 'no': 'Pass', 'nb': 'Pass', 'sv': 'Pass', 'fi': 'Passit', 'is': 'Passar', 'cs': 'Průkazy', 'sk': 'Preukazy', 'pl': 'Przepustki', 'ru': 'Пропуска', 'uk': 'Перепустки', 'bg': 'Пропуски', 'sr': 'Пропуснице', 'hr': 'Propusnice', 'sl': 'Prepustnice', 'hu': 'Belépők', 'ro': 'Permise', 'el': 'Πάσα', 'et': 'Pääsmed', 'lt': 'Leidimai', 'lv': 'Caurlaides', 'he': 'מעברים', 'iw': 'מעברים', 'ga': 'Pasanna', 'cy': 'Tocynnau', 'mt': 'Passijiet', 'sq': 'Leje', 'ar': 'تصاريح', 'tr': 'Geçişler'}
 SERVER_HOST = os.environ.get("SERVER_HOST", "multipass.kikaron.com")
 ORG_IDENTIFIER = os.environ.get("ORG_IDENTIFIER", "00000000-01DC-01DC-01DC-000000000000")  # Vaultwarden's fixed SSO org id (any other value: 401 on its org policies)
 MARKETING_VERSION = os.environ.get("MARKETING_VERSION", "")
@@ -97,7 +98,7 @@ def local_xcconfig():
         # no Authenticator, so point it at our own group.
         f"SHARED_APP_GROUP_IDENTIFIER = {APP_GROUP}",
         "APPICON_NAME = AppIcon",
-        f"BMPW_BUNDLE_DISPLAY_NAME = {STORE_NAME}",
+        f"BMPW_BUNDLE_DISPLAY_NAME = {PRODUCT_NAME}",
         "PROVISIONING_PROFILE_SPECIFIER =",
         "PROVISIONING_PROFILE_SPECIFIER_ACTION_EXTENSION =",
         "PROVISIONING_PROFILE_SPECIFIER_AUTOFILL_EXTENSION =",
@@ -156,6 +157,7 @@ def info_plists():
     def app(d):
         rebrand_values(d)
         d["CFBundleName"] = PRODUCT_NAME
+        d["CFBundleDisplayName"] = PRODUCT_NAME
         # EXPORT COMPLIANCE. ITSAppUsesNonExemptEncryption=false records
         # Daniel's declaration of 2026-10-05, made in App Store Connect for
         # builds 20261005.1531 and .1643: the app uses standard encryption
@@ -226,34 +228,38 @@ KEEP_BITWARDEN = (
 KEY = re.compile(r'[ \t]*"((?:[^"\\]|\\.)*)"')
 
 
-def debrand(m):
+def debrand(m, product=PRODUCT_NAME):
     """Keep the key / markup (group 1 and 3), rebrand the value (group 2)."""
     key = KEY.match(m.group(1))
     if key and key.group(1).startswith(KEEP_BITWARDEN):
         return m.group(0)
     # (?<!@): leave %#@BitwardenSomething@ plural variable names alone.
-    return m.group(1) + re.sub(r"(?<!@)Bitwarden", PRODUCT_NAME, m.group(2)) + m.group(3)
+    return m.group(1) + re.sub(r"(?<![/.@\w])Multipass(?!\w)", product,
+                                 re.sub(r"(?<!@)Bitwarden", product, m.group(2))) + m.group(3)
 
 
 def localizations():
     base = "BitwardenResources/Localizations"
     for lproj in sorted(os.listdir(p(base))):
+        product = PRODUCT_NAMES.get(lproj.split('.')[0].split('-')[0], PRODUCT_NAME)
+        write(os.path.join(base, lproj, "InfoPlist.strings"),
+              f'"CFBundleDisplayName" = "{product}";\n"CFBundleName" = "{product}";\n')
         for name in ("Localizable.strings", "Localizable.stringsdict", "InfoPlist.strings"):
             rel = os.path.join(base, lproj, name)
             if not os.path.exists(p(rel)):
                 continue
             text = read(rel)
             if name.endswith(".stringsdict"):
-                out = DICT_STRING.sub(debrand, text)
+                out = DICT_STRING.sub(lambda m: debrand(m, product), text)
             else:
-                out = STRINGS_LINE.sub(debrand, text)
+                out = STRINGS_LINE.sub(lambda m: debrand(m, product), text)
             if lproj == "nl.lproj":
                 # The vault's own word in Dutch (Daniel, 2026-10-05): not
-                # "hoofdwachtwoord" but "Multipass-wachtwoord", as the web
+                # "hoofdwachtwoord" but "Passess-wachtwoord", as the web
                 # vault says it (multipass/web in the Kikaron repo). Values
                 # only; a no-op once applied.
                 pat = DICT_STRING if name.endswith(".stringsdict") else STRINGS_LINE
-                out = pat.sub(lambda m: m.group(1) + MASTER_NL.sub("Multipass-wachtwoord", m.group(2)) + m.group(3), out)
+                out = pat.sub(lambda m: m.group(1) + MASTER_NL.sub("Passess-wachtwoord", m.group(2)) + m.group(3), out)
             if out != text:
                 write(rel, out)
     replace("BitwardenShared/Core/Tools/Utilities/CredentialManagerFactory.swift",
@@ -265,9 +271,9 @@ def localizations():
 def default_server():
     write("BitwardenKit/Core/Platform/Models/Domain/EnvironmentURLData+Kikaron.swift",
           "import Foundation\n\n"
-          "// Kikaron Multipass: the server a fresh install points at. Generated by kikaron/brand.sh.\n"
+          "// Kikaron Pass: the server a fresh install points at. Generated by kikaron/brand.sh.\n"
           "public extension EnvironmentURLData {\n"
-          "    /// The Multipass server, preselected (as self-hosted) on first launch.\n"
+          "    /// The Passess server, preselected (as self-hosted) on first launch.\n"
           f'    static let defaultMultipass = EnvironmentURLData(base: URL(string: "https://{SERVER_HOST}")!)\n'
           "}\n")
     rel = "BitwardenShared/Core/Platform/Services/EnvironmentService.swift"
@@ -294,7 +300,7 @@ def default_server():
 
 KIKARON_STRINGS = """import Foundation
 
-// Kikaron Multipass: "Log in with Kikaron". Generated by kikaron/brand.sh.
+// Kikaron Pass: "Log in with Kikaron". Generated by kikaron/brand.sh.
 
 /// The Kikaron sign-in opens by itself when the app STARTS without an account
 /// (armed by the start route, not after a log-out, never in an extension); after
@@ -320,10 +326,10 @@ enum KikaronStrings {
 
     static var unlockHint: String {
         switch language {
-        case "nl": "Voer uw Multipass-wachtwoord in om uw kluis te openen."
-        case "de": "Geben Sie Ihr Multipass-Passwort ein, um Ihren Tresor zu öffnen."
-        case "fr": "Saisissez votre mot de passe Multipass pour ouvrir votre coffre."
-        default: "Enter your Multipass password to open your vault."
+        case "nl": "Voer uw Passen-wachtwoord in om uw kluis te openen."
+        case "de": "Geben Sie Ihr Pässe-Passwort ein, um Ihren Tresor zu öffnen."
+        case "fr": "Saisissez votre mot de passe Pass pour ouvrir votre coffre."
+        default: "Enter your Passess password to open your vault."
         }
     }
 
@@ -338,10 +344,10 @@ enum KikaronStrings {
 
     static var multipassPassword: String {
         switch language {
-        case "nl": "Multipass-wachtwoord"
-        case "de": "Multipass-Passwort"
-        case "fr": "Mot de passe Multipass"
-        default: "Multipass password"
+        case "nl": "Passen-wachtwoord"
+        case "de": "Pässe-Passwort"
+        case "fr": "Mot de passe Pass"
+        default: "Passess password"
         }
     }
 
@@ -457,7 +463,7 @@ def kikaron_sign_in():
             "        // Get the single sign on details for the user.\n        do {\n")
 
     # A private browser session for the Kikaron sign-in (DEFAULT since Daniel,
-    # 2026-10-05: "I don't want to get this screen on iOS" - iOS's "'Multipass'
+    # 2026-10-05: "I don't want to get this screen on iOS" - iOS's "'Passess'
     # wants to use 'multipass.kikaron.com' to sign in" sheet, shown only for a
     # session that shares Safari's cookies). The price: the first sign-in shows
     # Kikaron's login page in the sheet even when Safari is signed in; after
@@ -562,13 +568,13 @@ def settings():
 
 def unlock_screen():
     rel = "BitwardenShared/UI/Auth/VaultUnlock/VaultUnlockView.swift"
-    # Title "Multipass" (upstream: "Verify master password", truncated).
+    # Title "Passess" (upstream: "Verify master password", truncated).
     replace(rel, "    var navigationTitle: String {\n"
                  "        store.state.unlockMethod == .pin\n"
                  "            ? Localizations.verifyPIN\n"
                  "            : Localizations.verifyMasterPassword\n"
                  "    }\n",
-                 f"    var navigationTitle: String {{\n        \"{PRODUCT_NAME}\" // Kikaron\n    }}\n")
+                 "    var navigationTitle: String {\n        Localizations.bitwarden // Kikaron\n    }\n")
     # No account switcher.
     replace(rel, "        ZStack {\n            scrollView\n            profileSwitcher\n        }\n",
                  "        ZStack {\n            scrollView // Kikaron: no account switcher\n        }\n")
@@ -657,7 +663,7 @@ def notices():
             "        // Bitwarden's trademark guidelines.\n"
             '        """\n'
             '        © Bitwarden Inc. 2015\\(String.enDash)\\(Calendar.current.component(.year, from: timeProvider.presentTime))\n'
-            '        Kikaron Multipass was developed using Bitwarden® open source software. \\\n'
+            '        Kikaron Pass was developed using Bitwarden® open source software. \\\n'
             '        Not affiliated with or endorsed by Bitwarden, Inc.\n'
             '        Modified by Cornae (2026). GPL-3.0, without any warranty.\n'
             f'        Source: {SOURCE_URL}\n'

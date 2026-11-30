@@ -24,7 +24,7 @@ struct VaultUnlockView: View {
 
     /// The view's navigation title.
     var navigationTitle: String {
-        "Multipass" // Kikaron
+        Localizations.bitwarden // Kikaron
     }
 
     var body: some View {

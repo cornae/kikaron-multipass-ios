@@ -3,7 +3,7 @@
 "AddFolder" = "Папка кошуу";
 "AnErrorHasOccurred" = "Ката кетти.";
 "Back" = "Артка";
-"Bitwarden" = "Multipass";
+"Bitwarden" = "Passess";
 "Cancel" = "Жокко чыгаруу";
 "Copy" = "Көчүрүү";
 "CopyLicenseNumber" = "Лицензия номерин көчүрүү";
@@ -98,7 +98,7 @@
 "ExtensionReady" = "Сиз кирүүгө даярсыз!";
 "ExtensionSetup" = "Сиздин кирүү маалыматтарыңыз азыр Safari, Chrome жана башка колдоого алынган колдонмолордон оңой жеткиликтүү.";
 "ExtensionSetup2" = "Safari жана Chromeдо, бөлүшүү сөлөкөтүн колдонуп Multipassди табыңыз (кеңеш: бөлүшүү менюсунун ылдыйкы катарында оңго жылдырыңыз).";
-"ExtensionTapIcon" = "Кошумча мүмкүнчүлүктөрдү ишке киргизүү үчүн менюдагы Multipass сөлөкөтүн басыңыз.";
+"ExtensionTapIcon" = "Кошумча мүмкүнчүлүктөрдү ишке киргизүү үчүн менюдагы Passess сөлөкөтүн басыңыз.";
 "ExtensionTurnOn" = "Safari жана башка колдонмолордо Multipassди күйгүзүү үчүн, менюнун ылдыйкы катарындагы “дагы” сөлөкөтүн басыңыз.";
 "Favorite" = "Тандалган";
 "Fingerprint" = "Манжа изи";
@@ -127,7 +127,7 @@
 "PasswordHint" = "Сырсөз боюнча кеңеш";
 "PasswordHintAlert" = "Биз сизге башкы сырсөзүңүз боюнча кеңеш менен электрондук кат жөнөттүк.";
 "PasswordOverrideAlert" = "Учурдагы сырсөздү алмаштыргыңыз келгенине ишенесизби?";
-"PushNotificationAlert" = "Multipass купчулду түртмө билдирүүлөрдү колдонуу менен автоматтык түрдө синхрондоштуруп турат. Эң жакшы тажрыйба үчүн, түртмө билдирүүлөргө уруксат суралганда кийинки суроодо “Уруксат берүү” дегенди тандаңыз.";
+"PushNotificationAlert" = "Passess купчулду түртмө билдирүүлөрдү колдонуу менен автоматтык түрдө синхрондоштуруп турат. Эң жакшы тажрыйба үчүн, түртмө билдирүүлөргө уруксат суралганда кийинки суроодо “Уруксат берүү” дегенди тандаңыз.";
 "Security" = "Коопсуздук";
 "Select" = "Тандоо";
 "ItemUpdated" = "Элемент сакталды";
@@ -143,7 +143,7 @@
 "UnlockWithOpticID" = "Optic ID менен ачуу";
 "UnlockWithPIN" = "PIN код менен ачуу";
 "VerificationCode" = "Текшерүү коду";
-"WebVault" = "Multipass веб купчу";
+"WebVault" = "Passess веб купчу";
 "Items" = "Элементтер";
 "ExtensionActivated" = "Кошумча мүмкүнчүлүктөр иштетилди!";
 "ItemsForUri" = "%1$@ үчүн элементтер";
@@ -197,7 +197,7 @@
 "EnvironmentSaved" = "Чөйрөнүн URL даректери сакталды.";
 "IdentityUrl" = "Иденттүүлүк серверинин URL дареги";
 "SelfHostedEnvironment" = "Өзүн өзү камсыздоочу чөйрө";
-"SelfHostedEnvironmentFooter" = "Өзүңүздүн ички сервериңизде жайгашкан Multipass орнотмосунун базалык URL дарегин көрсөтүңүз.";
+"SelfHostedEnvironmentFooter" = "Өзүңүздүн ички сервериңизде жайгашкан Passess орнотмосунун базалык URL дарегин көрсөтүңүз.";
 "ServerUrl" = "Сервердин URL дареги";
 "WebVaultUrl" = "Веб купч серверинин URL дареги";
 "CustomFields" = "Ыңгайлаштырылган талаалар";
@@ -260,7 +260,7 @@
 "ShowWebsiteIcons" = "Веб-сайттын сөлөкөттөрүн көрсөтүү";
 "ShowWebsiteIconsDescription" = "Ар бир кирүүнүн жанында таанымал сүрөттү көрсөтүү.";
 "IconsUrl" = "Сөлөкөт серверинин URL дареги";
-"AutofillWithBitwarden" = "Multipass менен автолуктоо";
+"AutofillWithBitwarden" = "Passess менен автолуктоо";
 /* Section header and screen title for viewing/managing a cipher's collections. */
 "Collections" = "Жыйындылар";
 /* Section header and screen title for viewing/managing a cipher's shared folders. */
@@ -301,9 +301,9 @@
 "AutofillTurnOn2" = "2. “Сырсөздөр” дегенди басыңыз";
 "AutofillTurnOn3" = "3. “Автолуктоо Сырсөздөрү” дегенди басыңыз";
 "AutofillTurnOn4" = "4. Автолуктоону күйгүзүңүз";
-"AutofillTurnOn5" = "5. “Multipass”ди тандаңыз";
+"AutofillTurnOn5" = "5. “Passess”ди тандаңыз";
 "PasswordAutofill" = "Сырсөздү автолуктоо";
-"BitwardenAutofillAlert2" = "Купчулга жаңы кирүүлөрдү кошуунун эң оңой жолу - Multipass Сырсөз Автолуктоо кошумча мүмкүнчүлүгүн колдонуу. Multipass Сырсөз Автолуктоо кошумча мүмкүнчүлүгүн колдонуу жөнүндө көбүрөөк билүү үчүн “Орнотуулар” бетине өтүңүз.";
+"BitwardenAutofillAlert2" = "Купчулга жаңы кирүүлөрдү кошуунун эң оңой жолу - Passess Сырсөз Автолуктоо кошумча мүмкүнчүлүгүн колдонуу. Passess Сырсөз Автолуктоо кошумча мүмкүнчүлүгүн колдонуу жөнүндө көбүрөөк билүү үчүн “Орнотуулар” бетине өтүңүз.";
 "InvalidEmail" = "Электрондук почта дареги туура эмес.";
 "InvalidEmailAddresses" = "Жараксыз электрондук почта даректер";
 "NoEmailAddressesEntered" = "Электрондук почта даректери киргизилген жок";
@@ -627,12 +627,12 @@
 "ContinueToPrivacyPolicy" = "Купуялык саясатына улантуу?";
 "ContinueToAppStore" = "Колдонмолор дүкөнүнө улантуу?";
 "ContinueWithoutSyncing" = "Синхрондоштуруусуз улантуу";
-"TwoStepLoginDescriptionLong" = "Multipass веб колдонмосунда эки кадамдуу кирүүнү орнотуу менен аккаунтуңузду коопсуз кылыңыз.";
+"TwoStepLoginDescriptionLong" = "Passess веб колдонмосунда эки кадамдуу кирүүнү орнотуу менен аккаунтуңузду коопсуз кылыңыз.";
 "YouCanImportDataToYourVaultOnX" = "Сиз %1$@ купчулуңузга маалыматтарды импорттой аласыз.";
 "PrivacyPolicyDescriptionLong" = "bitwarden.com сайтындагы купуялык саясатыбыз менен таанышыңыз.";
-"ExploreMoreFeaturesOfYourBitwardenAccountOnTheWebApp" = "Multipass аккаунтуңуздун дагы көп функцияларын веб колдонмодо изилдеңиз.";
+"ExploreMoreFeaturesOfYourBitwardenAccountOnTheWebApp" = "Passess аккаунтуңуздун дагы көп функцияларын веб колдонмодо изилдеңиз.";
 "LearnAboutOrganizationsDescriptionLong" = "Bitwarden уюмду колдонуу менен купчул элементтериңизди башкалар менен бөлүшүүгө мүмкүнчүлүк берет. bitwarden.com веб-сайтында көбүрөөк билип алыңыз.";
-"RateAppDescriptionLong" = "Башкаларга Multipass аларга туура келеби же жокпу билүүгө жардам бериңиз. Колдонмолор дүкөнүнө барып, азыр баа коюңуз.";
+"RateAppDescriptionLong" = "Башкаларга Passess аларга туура келеби же жокпу билүүгө жардам бериңиз. Колдонмолор дүкөнүнө барып, азыр баа коюңуз.";
 "CreatedX" = "%1$@ түзүлгөн";
 "YourOrganizationPermissionsWereUpdatedRequeringYouToSetAMasterPassword" = "Уюмуңуздун уруксаттары жаңыртылып, сизден башкы сырсөз коюу талап кылынат.";
 "YourOrganizationRequiresYouToSetAMasterPassword" = "Уюмуңуз сизден башкы сырсөз коюуну талап кылат.";
@@ -672,13 +672,13 @@
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "Жетекчилик тур менен коопсуз кирүү маалыматтарын түзүү жөнүндө көбүрөөк билүү.";
 "ExportVaultFilePwProtectInfo" = "Бул файл экспорттоо сырсөз менен корголот жана чечүү үчүн файлдын сырсөзүн талап кылат.";
 "IntroCarouselPage1Title" = "Коопсуздук, биринчи орунда";
-"IntroCarouselPage1Message" = "Кирүүлөрдү, карталарды жана иденттүүлүктөрдү коопсуз купчулуңузга сактаңыз. Multipass сиз үчүн маанилүү нерселерди коргоо үчүн нөлдүк билимди, учтан-учка шифрлөөнү колдонот.";
+"IntroCarouselPage1Message" = "Кирүүлөрдү, карталарды жана иденттүүлүктөрдү коопсуз купчулуңузга сактаңыз. Passess сиз үчүн маанилүү нерселерди коргоо үчүн нөлдүк билимди, учтан-учка шифрлөөнү колдонот.";
 "IntroCarouselPage2Title" = "Тез жана оңой кирүү";
 "IntroCarouselPage2Message" = "Бир да тамга терип кирбестен эсептериңизге кирүү үчүн биометриялык ачууну жана автолуктоону орнотуңуз.";
 "IntroCarouselPage3Title" = "Кирүүлөрүңүздү жакшыртыңыз";
 "IntroCarouselPage3Message" = "Бардык эсептериңиз үчүн күчтүү, уникалдуу сырсөздөрдү түзүү жана сактоо үчүн генераторду колдонуңуз.";
 "IntroCarouselPage4Title" = "Сиздин маалыматтарыңыз, керек болгон убакта жана жерде";
-"IntroCarouselPage4Message" = "Multipass мобилдик, браузер жана иш такта колдонмолору менен чектөөсүз түзмөктөрдө чектөөсүз сырсөздөрдү сактаңыз.";
+"IntroCarouselPage4Message" = "Passess мобилдик, браузер жана иш такта колдонмолору менен чектөөсүз түзмөктөрдө чектөөсүз сырсөздөрдү сактаңыз.";
 "AccountSetup" = "Аккаунтту орнотуу";
 "SetUpUnlock" = "Ачууну орнотуу";
 "SetUpBiometricsOrChooseAPinCodeToQuicklyAccessYourVaultAndAutofillYourLogins" = "Купчулуңузга тез кирүү жана кирүүлөрүңүздү автолуктоо үчүн биометрияны орнотуңуз же PIN кодду тандаңыз.";
@@ -711,7 +711,7 @@
 "MasterPasswordRequired" = "Башкы сырсөз (талап кылынат)";
 "RetypeMasterPasswordRequired" = "Башкы сырсөздү кайра териңиз (талап кылынат)";
 "RetypeNewMasterPasswordRequired" = "Жаңы башкы сырсөздү кайра териңиз (талап кылынат)";
-"BitwardenCannotResetALostOrForgottenMasterPassword" = "Multipass жоготулган же унутулган башкы сырсөздү кайра орното албайт.";
+"BitwardenCannotResetALostOrForgottenMasterPassword" = "Passess жоготулган же унутулган башкы сырсөздү кайра орното албайт.";
 "LearnAboutWaysToPreventAccountLockout" = "Аккаунттун кулпуланышын алдын алуунун жолдору жөнүндө билүү";
 "RestartRegistration" = "Каттоону кайра баштоо";
 "Expired" = "Мөөнөтү бүткөн";
@@ -740,7 +740,7 @@
 "ContinueToBitwarden" = "Multipassге улантуу";
 "BackToSettings" = "Орнотууларга кайтуу";
 "YoureAllSet" = "Баары даяр!";
-"AutoFillActivatedDescriptionLong" = "Эми сиз сакталган сырсөздөрүңүздү колдонуп, колдонмолорго жана веб-сайттарга кирүү үчүн автолуктоону колдоно аласыз. Эми, сиз Multipass сунуш кылган бардык нерсени изилдей аласыз.";
+"AutoFillActivatedDescriptionLong" = "Эми сиз сакталган сырсөздөрүңүздү колдонуп, колдонмолорго жана веб-сайттарга кирүү үчүн автолуктоону колдоно аласыз. Эми, сиз Passess сунуш кылган бардык нерсени изилдей аласыз.";
 "GetStarted" = "Баштоо";
 "Dismiss" = "Жабуу";
 "SaveAndProtectYourData" = "Маалыматтарыңызды сактоо жана коргоо";
@@ -789,9 +789,9 @@
 "YoullDeleteThisFileAfterImportIsComplete" = "Сиз импорт аяктагандан кийин бул файлды өчүрөсүз.";
 "NeedHelpCheckOutImportHelp" = "Жардам керекпи? **[импортко жардам](%1$@)** бөлүмүн карап көрүңүз";
 "OnYourComputerOpenANewBrowserTabAndGoTo" = "Компьютериңизде, жаңы браузер баракчасын ачып, **%1$@ дарегине өтүңүз.**";
-"LogInToTheBitwardenWebApp" = "**Multipass веб колдонмосуна кириңиз.**";
+"LogInToTheBitwardenWebApp" = "**Passess веб колдонмосуна кириңиз.**";
 "ImportLoginsToBitwarden" = "Кирүүлөрдү Multipassге импорттоо";
-"InTheBitwardenNavigationFindTheToolsOptionAndSelectImportData" = "Multipass навигациясында, **Куралдар параметрин табыңыз** жана **Маалыматтарды импорттоону тандаңыз.**";
+"InTheBitwardenNavigationFindTheToolsOptionAndSelectImportData" = "Passess навигациясында, **Куралдар параметрин табыңыз** жана **Маалыматтарды импорттоону тандаңыз.**";
 "FillOutTheFormAndImportYourSavedPasswordFile" = "Форманы толтуруп, **сакталган сырсөз файлыңызды импорттоңуз.**";
 "SelectImportDataInTheWebAppThenDoneToFinishSyncing" = "Веб колдонмодо **Маалыматтарды импорттоону тандаңыз**, андан кийин синхрондоштурууну аяктоо үчүн **Бүттү** дегенди басыңыз.";
 "ForYourSecurityBeSureToDeleteYourSavedPasswordFile" = "Коопсуздугуңуз үчүн, **сакталган сырсөз файлыңызды өчүрүүнү** унутпаңыз.";
@@ -818,7 +818,7 @@
 "NoAccountFoundPleaseLogInAgainIfYouContinueToSeeThisError" = "Аккаунт табылган жок. Эгерде бул катны көрө берсеңиз, кайра кириңиз.";
 "ImportError" = "Импорттоо катасы";
 "NoLoginsWereImported" = "Эч кандай кирүүлөр импорттолгон жок";
-"ThisIsNotARecognizedServerDescriptionLong" = "Бул таанылган Multipass сервери эмес. Провайдериңизден текшеришиңиз же сервериңизди жаңыртышыңыз керек болушу мүмкүн.";
+"ThisIsNotARecognizedServerDescriptionLong" = "Бул таанылган Passess сервери эмес. Провайдериңизден текшеришиңиз же сервериңизди жаңыртышыңыз керек болушу мүмкүн.";
 "LoginsImported" = "Кирүүлөр импорттолду";
 "RememberToDeleteYourImportedPasswordFileFromYourComputer" = "Импорттолгон сырсөз файлын компьютериңизден өчүрүүнү унутпаңыз.";
 "SomethingWentWrong" = "Бир нерсе туура эмес кетти";
@@ -888,7 +888,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "Журналдарды жергиликтүү түрдө чогултуу жана текшерүү үчүн убактылуу журналдоону иштетиңиз. Иштетилгенде, колдонмонун абалдары жана тармактык чакыруулар журналга жазылышы мүмкүн—эч качан купчулдун купуя маалыматтары эмес.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "Баштоо үчүн, журналдоо узактыгын коюңуз. Журналдоо бул мөөнөттөн кийин автоматтык түрдө өчөт, бул сизге кандайдыр бир көйгөйлөрдү кайталап жатканда иш-аракеттерди жазып алууга убакыт берет.";
 "LoggingDuration" = "Журналдоо узактыгы";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Журналдар 30 күндөн кийин автоматтык түрдө өчүрүлөт. Multipass сиздин журнал маалыматтарыңызга аны бөлүшкөнүңүздө гана кире алат.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Журналдар 30 күндөн кийин автоматтык түрдө өчүрүлөт. Passess сиздин журнал маалыматтарыңызга аны бөлүшкөнүңүздө гана кире алат.";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "Эмне журналга жазылары жана жазылбасы тууралуу маалымат алуу үчүн **[Bitwarden жардам борборуна](%1$@)** кириңиз.";
 "ShowMore" = "Көбүрөөк көрсөтүү";
 "ShowLess" = "Азыраак көрсөтүү";
@@ -942,7 +942,7 @@
 "LastEdited" = "Акыркы түзөтүү: %1$@";
 "PasswordLastUpdated" = "Сырсөз акыркы жаңыртуу: %1$@";
 "DecryptionError" = "Чечүү катасы";
-"BitwardenCouldNotDecryptThisVaultItemDescriptionLong" = "Multipass бул купчул элементин чече албай калды. Кошумча маалымат жоготууну болтурбоо үчүн бул ката отчетун көчүрүп, кардарларды тейлөө бөлүмү менен бөлүшүңүз.";
+"BitwardenCouldNotDecryptThisVaultItemDescriptionLong" = "Passess бул купчул элементин чече албай калды. Кошумча маалымат жоготууну болтурбоо үчүн бул ката отчетун көчүрүп, кардарларды тейлөө бөлүмү менен бөлүшүңүз.";
 "CopyErrorReport" = "Ката отчетун көчүрүү";
 "ErrorCannotDecrypt" = "[ката: чечүү мүмкүн эмес]";
 "AccountsSyncedFromBitwardenApp" = "Bitwarden колдонмосунан синхрондоштурулган аккаунттар";
@@ -1000,7 +1000,7 @@
 "Skip" = "Өткөрүп жиберүү";
 "Steam" = "Steam";
 "StoreAllOfYourLoginsAndSyncVerificationCodesDirectlyWithTheAuthenticatorApp" = "Бардык кирүү маалыматтарыңызды сактап, текшерүү коддорун Authenticator колдонмосу менен түздөн-түз синхрондоштуруңуз.";
-"SyncWithBrowserDescriptionLong" = "%1$@ туташуу үчүн, баштапкы браузериңизди Multipass мобилдик колдонмосу менен синхрондоштуруңуз. Браузериңиз ачылганда, эгер суралса, кирүүнү аяктаңыз. Синхрондоштуруу аяктагандан кийин, сиз бул колдонмого кайтарыласыз.";
+"SyncWithBrowserDescriptionLong" = "%1$@ туташуу үчүн, баштапкы браузериңизди Passess мобилдик колдонмосу менен синхрондоштуруңуз. Браузериңиз ачылганда, эгер суралса, кирүүнү аяктаңыз. Синхрондоштуруу аяктагандан кийин, сиз бул колдонмого кайтарыласыз.";
 "SyncWithBitwardenApp" = "Bitwarden колдонмосу менен синхрондоштуруу";
 "SyncWithBrowser" = "Браузер менен синхрондоштуруу";
 "SyncWithTheBitwardenApp" = "Bitwarden колдонмосу менен синхрондоштуруу";
@@ -1043,7 +1043,7 @@
 "ContactYourAdminToRegainAccess" = "Кирүү мүмкүнчүлүгүн кайра алуу үчүн администраторуңузга кайрылыңыз.";
 "LeaveX" = "%1$@ уюмунан чыгуу";
 "YouLeftTheOrganization" = "Сиз уюмдан чыктыңыз";
-"ItemTransferRequiresMainAppDescriptionLong" = "Уюм сиздин жеке элементтериңизге ээлик укугун сурап жатат. Бул сурамды карап чыгуу жана бүтүрүү үчүн негизги Multipass колдонмосун ачыңыз.";
+"ItemTransferRequiresMainAppDescriptionLong" = "Уюм сиздин жеке элементтериңизге ээлик укугун сурап жатат. Бул сурамды карап чыгуу жана бүтүрүү үчүн негизги Passess колдонмосун ачыңыз.";
 "ThisSettingIsManagedByYourOrganization" = "Бул орнотуу уюмуңуз тарабынан башкарылат.";
 "YourOrganizationHasSetTheMaximumSessionTimeoutToX" = "Уюмуңуз сессиянын максималдуу бүтүү убактысын %1$@ кылып коюптур.";
 "YourOrganizationHasSetTheDefaultSessionTimeoutToNever" = "Уюмуңуз сессиянын баштапкы бүтүү убактысын эч качан деп коюптур.";
@@ -1101,7 +1101,7 @@
 "MasterPasswordUnlockCleared" = "masterPasswordUnlock тазаланды.";
 "SsoCookiesCleared" = "SSO кукилери тазаланды";
 "YourRequestWasInterruptedBecauseTheAppNeededToReAuthenticatePleaseTryAgain" = "Сиздин сурамыңыз колдонмо кайра аутентификациядан өтүү керек болгондуктан үзгүлтүккө учурады. Кайра аракет кылыңыз.";
-"AutofillWithBitwardenDescriptionLong" = "Multipass колдонмолорго жана веб-сайттарга киргениңизде сырсөздөрүңүздү жана башка кирүү маалыматтарыңызды сунуштай алат.";
+"AutofillWithBitwardenDescriptionLong" = "Passess колдонмолорго жана веб-сайттарга киргениңизде сырсөздөрүңүздү жана башка кирүү маалыматтарыңызды сунуштай алат.";
 "LearnMoreAboutAutofill" = "Автолуктоо жөнүндө көбүрөөк билүү";
 "TurnOnNow" = "Азыр күйгүзүү";
 "AcceptTransfer" = "Өткөрүүнү кабыл алуу";

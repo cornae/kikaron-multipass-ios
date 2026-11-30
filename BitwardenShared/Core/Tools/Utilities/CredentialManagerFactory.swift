@@ -75,7 +75,7 @@ extension ASCredentialExportManager: CredentialExportManager {
                 accounts: [importableAccount],
                 formatVersion: exportOptions.formatVersion,
                 exporterRelyingPartyIdentifier: Bundle.main.appIdentifier,
-                exporterDisplayName: "Multipass",
+                exporterDisplayName: "Passess",
                 timestamp: Date.now,
             ),
         )

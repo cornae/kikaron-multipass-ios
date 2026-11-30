@@ -31,7 +31,7 @@ DOTS = [  # (dx, dy, colour)
     (0, 1, (0x8A, 0x6A, 0x45)),   # bottom: brown
     (-1, 0, (0xCF, 0xE9, 0xF5)),  # left: pale
 ]
-PRODUCT_NAME = os.environ.get("PRODUCT_NAME", "Multipass")
+PRODUCT_NAME = os.environ.get("PRODUCT_NAME", "Passess")
 
 
 def concept_a(out):

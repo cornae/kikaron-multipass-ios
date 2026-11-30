@@ -3,7 +3,7 @@
 "AddFolder" = "폴더 추가";
 "AnErrorHasOccurred" = "오류가 발생했습니다.";
 "Back" = "뒤로";
-"Bitwarden" = "Multipass";
+"Bitwarden" = "Passess";
 "Cancel" = "취소";
 "Copy" = "복사";
 "CopyLicenseNumber" = "면허 번호 복사";
@@ -98,7 +98,7 @@
 "ExtensionReady" = "로그인할 준비가 되었습니다!";
 "ExtensionSetup" = "이제 Safari, Chrome 및 다른 앱에서 로그인에 간단히 접근할 수 있습니다.";
 "ExtensionSetup2" = "Safari 및 Chrome에서는 공유 아이콘을 사용하면 Multipass을 찾을 수 있습니다(참고: 공유 메뉴의 아래쪽 줄을 오른쪽으로 스크롤하세요).";
-"ExtensionTapIcon" = "확장 프로그램을 실행하려면 메뉴에서 Multipass 아이콘을 누르세요.";
+"ExtensionTapIcon" = "확장 프로그램을 실행하려면 메뉴에서 Passess 아이콘을 누르세요.";
 "ExtensionTurnOn" = "Safari 및 다른 앱에서 Multipass을 사용 설정하려면 메뉴의 아래쪽 줄에서 \"기타\" 아이콘을 누르세요.";
 "Favorite" = "즐겨찾기";
 "Fingerprint" = "지문";
@@ -143,7 +143,7 @@
 "UnlockWithOpticID" = "Optic ID를 사용하여 잠금 해제";
 "UnlockWithPIN" = "PIN 코드를 사용하여 잠금 해제";
 "VerificationCode" = "인증 코드";
-"WebVault" = "Multipass 웹 보관함";
+"WebVault" = "Passess 웹 보관함";
 "Items" = "항목";
 "ExtensionActivated" = "확장 프로그램이 활성화되었습니다!";
 "ItemsForUri" = "%1$@에 대한 항목";
@@ -301,9 +301,9 @@
 "AutofillTurnOn2" = "2. \"암호 및 계정\" 탭하기";
 "AutofillTurnOn3" = "3. \"암호 자동 완성\" 탭하기";
 "AutofillTurnOn4" = "4. 자동 완성을 켜기";
-"AutofillTurnOn5" = "5. \"Multipass\"을 선택하세요.";
+"AutofillTurnOn5" = "5. \"Passess\"을 선택하세요.";
 "PasswordAutofill" = "비밀번호 자동 완성";
-"BitwardenAutofillAlert2" = "보관함에 새 로그인을 추가하는 가장 쉬운 방법은 Multipass 비밀번호 자동 완성 확장 프로그램을 사용하는 것입니다. \"설정\" 화면으로 이동하여 Multipass 비밀번호 자동 완성 확장 프로그램에 대해 더 자세히 알아보세요.";
+"BitwardenAutofillAlert2" = "보관함에 새 로그인을 추가하는 가장 쉬운 방법은 Passess 비밀번호 자동 완성 확장 프로그램을 사용하는 것입니다. \"설정\" 화면으로 이동하여 Passess 비밀번호 자동 완성 확장 프로그램에 대해 더 자세히 알아보세요.";
 "InvalidEmail" = "잘못된 이메일 주소입니다.";
 "InvalidEmailAddresses" = "잘못된 이메일 주소";
 "NoEmailAddressesEntered" = "입력된 이메일 주소 없음";
@@ -627,10 +627,10 @@
 "ContinueToPrivacyPolicy" = "개인정보처리방침으로 계속하시겠습니까?";
 "ContinueToAppStore" = "앱 스토어로 계속하시겠습니까?";
 "ContinueWithoutSyncing" = "동기화 없이 계속";
-"TwoStepLoginDescriptionLong" = "Multipass 웹 앱에서 2단계 로그인을 설정하여 계정을 더욱 안전하게 보호하세요.";
+"TwoStepLoginDescriptionLong" = "Passess 웹 앱에서 2단계 로그인을 설정하여 계정을 더욱 안전하게 보호하세요.";
 "YouCanImportDataToYourVaultOnX" = "%1$@에서 보관함으로 데이터를 가져올 수 있습니다.";
 "PrivacyPolicyDescriptionLong" = "bitwarden.com에서 개인정보처리방침을 확인하세요.";
-"ExploreMoreFeaturesOfYourBitwardenAccountOnTheWebApp" = "웹 앱에서 Multipass 계정의 더 많은 기능을 살펴보세요.";
+"ExploreMoreFeaturesOfYourBitwardenAccountOnTheWebApp" = "웹 앱에서 Passess 계정의 더 많은 기능을 살펴보세요.";
 "LearnAboutOrganizationsDescriptionLong" = "Bitwarden은 조직을 사용하여 보관함 항목들을 다른 사람과 공유할 수 있게 해줍니다. 자세한 내용은 bitwarden.com 사이트에서 확인해주세요.";
 "RateAppDescriptionLong" = "다른 사람들이 Multipass이 자신에게 적합한지 알아볼 수 있도록 도와주세요. 지금 앱 스토어를 방문하여 평가를 남겨주세요.";
 "CreatedX" = "생성됨 %1$@";
@@ -678,7 +678,7 @@
 "IntroCarouselPage3Title" = "로그인의 단계를 높이세요";
 "IntroCarouselPage3Message" = "생성기를 이용하여 모든 계정에 대해 강력하고 새로운 비밀번호를 만들고 저장하세요.";
 "IntroCarouselPage4Title" = "당신의 데이터, 필요한 때 필요한 곳에서";
-"IntroCarouselPage4Message" = "Multipass 모바일, 브라우저와 데스크톱 앱으로 다양한 기기 사이에 비밀번호를 제한 없이 저장하세요.";
+"IntroCarouselPage4Message" = "Passess 모바일, 브라우저와 데스크톱 앱으로 다양한 기기 사이에 비밀번호를 제한 없이 저장하세요.";
 "AccountSetup" = "계정 설정";
 "SetUpUnlock" = "잠금해제 설정";
 "SetUpBiometricsOrChooseAPinCodeToQuicklyAccessYourVaultAndAutofillYourLogins" = "생체 인증을 사용 설정하거나 PIN 코드를 선택하여 보관함에 빠르게 접근하고 자동 완성을 사용하세요.";
@@ -789,9 +789,9 @@
 "YoullDeleteThisFileAfterImportIsComplete" = "가져오기가 완료된 후 이 파일을 삭제하게 됩니다.";
 "NeedHelpCheckOutImportHelp" = "도움이 필요하신가요? **[가져오기 도움말](%1$@)**을 확인하세요";
 "OnYourComputerOpenANewBrowserTabAndGoTo" = "컴퓨터에서 새 브라우저 탭을 열고 **%1$@(으)로 이동하세요.**";
-"LogInToTheBitwardenWebApp" = "**Multipass 웹 앱에 로그인하세요.**";
+"LogInToTheBitwardenWebApp" = "**Passess 웹 앱에 로그인하세요.**";
 "ImportLoginsToBitwarden" = "Multipass으로 로그인 가져오기";
-"InTheBitwardenNavigationFindTheToolsOptionAndSelectImportData" = "Multipass 탐색에서 **도구 옵션을 찾아** **데이터 가져오기를 선택하세요.**";
+"InTheBitwardenNavigationFindTheToolsOptionAndSelectImportData" = "Passess 탐색에서 **도구 옵션을 찾아** **데이터 가져오기를 선택하세요.**";
 "FillOutTheFormAndImportYourSavedPasswordFile" = "양식을 작성하고 **저장된 비밀번호 파일을 가져오세요.**";
 "SelectImportDataInTheWebAppThenDoneToFinishSyncing" = "웹 앱에서 **데이터 가져오기를 선택**한 다음 **완료**를 선택하여 동기화를 완료하세요.";
 "ForYourSecurityBeSureToDeleteYourSavedPasswordFile" = "보안을 위해 **저장된 비밀번호 파일을 삭제해야 합니다.**";
@@ -813,12 +813,12 @@
 "GenerateCrash" = "충돌 생성";
 "GenerateErrorReport" = "오류 보고서 생성";
 "GenerateSdkErrorReport" = "SDK 오류 보고서 생성";
-"AllowAuthenticatorSyncing" = "Multipass Authenticator와 동기화 허용";
+"AllowAuthenticatorSyncing" = "Passess Authenticator와 동기화 허용";
 "AuthenticatorSync" = "인증자 동기화";
 "NoAccountFoundPleaseLogInAgainIfYouContinueToSeeThisError" = "계정을 찾을 수 없습니다. 이 오류가 계속 표시되면 다시 로그인하세요.";
 "ImportError" = "가져오기 오류";
 "NoLoginsWereImported" = "가져온 로그인이 없습니다";
-"ThisIsNotARecognizedServerDescriptionLong" = "인식할 수 없는 Multipass 서버입니다. 제공업체에 확인하거나 서버를 업데이트해야 할 수 있습니다.";
+"ThisIsNotARecognizedServerDescriptionLong" = "인식할 수 없는 Passess 서버입니다. 제공업체에 확인하거나 서버를 업데이트해야 할 수 있습니다.";
 "LoginsImported" = "가져온 로그인";
 "RememberToDeleteYourImportedPasswordFileFromYourComputer" = "컴퓨터에서 가져온 비밀번호 파일을 삭제하는 것을 잊지 마세요.";
 "SomethingWentWrong" = "문제가 발생했습니다";
@@ -1000,7 +1000,7 @@
 "Skip" = "건너뛰기";
 "Steam" = "Steam";
 "StoreAllOfYourLoginsAndSyncVerificationCodesDirectlyWithTheAuthenticatorApp" = "모든 로그인을 저장하고 인증 코드를 Authenticator 앱과 직접 동기화하세요.";
-"SyncWithBrowserDescriptionLong" = "%1$@에 연결하려면 기본 브라우저를 Multipass 모바일 앱과 동기화하세요. 브라우저가 열리면 메시지가 표시되면 로그인을 완료하세요. 동기화가 완료되면 이 앱으로 돌아갑니다.";
+"SyncWithBrowserDescriptionLong" = "%1$@에 연결하려면 기본 브라우저를 Passess 모바일 앱과 동기화하세요. 브라우저가 열리면 메시지가 표시되면 로그인을 완료하세요. 동기화가 완료되면 이 앱으로 돌아갑니다.";
 "SyncWithBitwardenApp" = "Bitwarden 앱과 동기화";
 "SyncWithBrowser" = "브라우저와 동기화";
 "SyncWithTheBitwardenApp" = "Bitwarden 앱과 동기화";
@@ -1043,7 +1043,7 @@
 "ContactYourAdminToRegainAccess" = "액세스 권한을 다시 얻으려면 관리자에게 문의하세요.";
 "LeaveX" = "%1$@ 떠나기";
 "YouLeftTheOrganization" = "조직을 떠났습니다";
-"ItemTransferRequiresMainAppDescriptionLong" = "조직에서 개인 항목의 소유권을 요청하고 있습니다. 기본 Multipass 앱을 열어 이 요청을 검토하고 완료하세요.";
+"ItemTransferRequiresMainAppDescriptionLong" = "조직에서 개인 항목의 소유권을 요청하고 있습니다. 기본 Passess 앱을 열어 이 요청을 검토하고 완료하세요.";
 "ThisSettingIsManagedByYourOrganization" = "이 설정은 조직에서 관리합니다.";
 "YourOrganizationHasSetTheMaximumSessionTimeoutToX" = "조직에서 최대 세션 시간 제한을 %1$@(으)로 설정했습니다.";
 "YourOrganizationHasSetTheDefaultSessionTimeoutToNever" = "조직에서 기본 세션 시간 제한을 사용 안 함으로 설정했습니다.";

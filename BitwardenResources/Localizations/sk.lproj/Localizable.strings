@@ -3,7 +3,7 @@
 "AddFolder" = "Pridať priečinok";
 "AnErrorHasOccurred" = "Vyskytla sa chyba.";
 "Back" = "Späť";
-"Bitwarden" = "Multipass";
+"Bitwarden" = "Preukazy";
 "Cancel" = "Zrušiť";
 "Copy" = "Kopírovať";
 "CopyLicenseNumber" = "Kopírovať číslo licencie";
@@ -93,13 +93,13 @@
 "ReactivateAppExtension" = "Znovu zapnúť rozšírenie aplikácie";
 "ExtensionAlmostDone" = "Takmer hotovo!";
 "ExtensionEnable" = "Aktivovať rozšírenie aplikácie";
-"ExtensionInSafari" = "V Safari nájdete Multipass použitím ikony zdieľania (tip: posúvajte doprava v spodnom riadku ponuky).";
+"ExtensionInSafari" = "V Safari nájdete Preukazy použitím ikony zdieľania (tip: posúvajte doprava v spodnom riadku ponuky).";
 "ExtensionInstantAccess" = "Získajte okamžitý prístup k vašim heslám!";
 "ExtensionReady" = "Ste pripravený prihlásiť sa!";
 "ExtensionSetup" = "Vaše prihlasovacie údaje sú teraz ľahko prístupné zo Safari, Chrome a ďalších podporovaných aplikácií.";
-"ExtensionSetup2" = "V Safari a Chrome nájdete Multipass použitím ikony zdieľania (tip: posúvajte doprava v spodnom riadku ponuky).";
+"ExtensionSetup2" = "V Safari a Chrome nájdete Preukazy použitím ikony zdieľania (tip: posúvajte doprava v spodnom riadku ponuky).";
 "ExtensionTapIcon" = "Klepnite na ikonu bitwarden v menu na spustenie rozšírenia.";
-"ExtensionTurnOn" = "Ak chcete zapnúť Multipass v Safari a iných aplikáciách, klepnite na ikonu \"viac\" v spodnom riadku ponuky.";
+"ExtensionTurnOn" = "Ak chcete zapnúť Preukazy v Safari a iných aplikáciách, klepnite na ikonu \"viac\" v spodnom riadku ponuky.";
 "Favorite" = "Obľúbené";
 "Fingerprint" = "Odtlačok prsta";
 "GeneratePassword" = "Generovať heslo";
@@ -127,7 +127,7 @@
 "PasswordHint" = "Nápoveď k heslu";
 "PasswordHintAlert" = "Poslali sme vám email s nápovedou k hlavnému heslu.";
 "PasswordOverrideAlert" = "Naozaj chcete prepísať aktuálne heslo?";
-"PushNotificationAlert" = "Multipass udržiava váš trezor automaticky synchronizovaný pomocou push notifikácií. Pre čo najlepší zážitok z používania vyberte v nasledujúcej výzve možnosť \"Povoliť\", keď budete požiadaní o povolenie push notifikácií.";
+"PushNotificationAlert" = "Preukazy udržiava váš trezor automaticky synchronizovaný pomocou push notifikácií. Pre čo najlepší zážitok z používania vyberte v nasledujúcej výzve možnosť \"Povoliť\", keď budete požiadaní o povolenie push notifikácií.";
 "Security" = "Zabezpečenie";
 "Select" = "Vybrať";
 "ItemUpdated" = "Položka bola uložená";
@@ -143,7 +143,7 @@
 "UnlockWithOpticID" = "Odomknúť s Optic ID";
 "UnlockWithPIN" = "Odomknúť s PIN kódom";
 "VerificationCode" = "Overovací kód";
-"WebVault" = "Webový trezor Multipass";
+"WebVault" = "Webový trezor Preukazy";
 "Items" = "Položky";
 "ExtensionActivated" = "Rozšírenie aktivované!";
 "ItemsForUri" = "Položky pre %1$@";
@@ -301,7 +301,7 @@
 "AutofillTurnOn2" = "2. Klepnite na \"Heslá\"";
 "AutofillTurnOn3" = "3. Klepnite na \"Automatické vypĺňanie hesiel\"";
 "AutofillTurnOn4" = "4. Zapnite automatické vypĺňanie";
-"AutofillTurnOn5" = "5. Vyberte \"Multipass\"";
+"AutofillTurnOn5" = "5. Vyberte \"Preukazy\"";
 "PasswordAutofill" = "Automatické vypĺňanie hesiel";
 "BitwardenAutofillAlert2" = "Najjednoduchší spôsob, ako pridať nové prihlasovacie údaje do trezora, je z rozšírenia Multipassu na automatické vypĺňanie. Ďalšie informácie o používaní rozšírenia pre automatické vypĺňanie získate prechodom na obrazovku nastavení.";
 "InvalidEmail" = "Neplatná e-mailová adresa.";
@@ -627,12 +627,12 @@
 "ContinueToPrivacyPolicy" = "Pokračovať na zásady ochrany osobných údajov?";
 "ContinueToAppStore" = "Pokračovať v obchode s aplikáciami?";
 "ContinueWithoutSyncing" = "Pokračovať bez synchronizácie";
-"TwoStepLoginDescriptionLong" = "Zabezpečte svoj účet nastavením dvojstupňového prihlasovania vo webovej aplikácii Multipass.";
+"TwoStepLoginDescriptionLong" = "Zabezpečte svoj účet nastavením dvojstupňového prihlasovania vo webovej aplikácii Preukazy.";
 "YouCanImportDataToYourVaultOnX" = "Údaje do trezora môžete importovať na stránke %1$@.";
 "PrivacyPolicyDescriptionLong" = "Pozrite si naše zásady ochrany osobných údajov na bitwarden.com.";
-"ExploreMoreFeaturesOfYourBitwardenAccountOnTheWebApp" = "Preskúmajte ďalšie funkcie svojho účtu na Multipass vo webovej aplikácii.";
+"ExploreMoreFeaturesOfYourBitwardenAccountOnTheWebApp" = "Preskúmajte ďalšie funkcie svojho účtu na Preukazy vo webovej aplikácii.";
 "LearnAboutOrganizationsDescriptionLong" = "Bitwarden vám umožňuje zdieľať vaše položky trezora s ostatnými pomocou organizácie. Viac informácií nájdete na webovej stránke bitwarden.com.";
-"RateAppDescriptionLong" = "Pomôžte ostatným zistiť, či je Multipass pre nich vhodný. Navštívte obchod s aplikáciami a pridajte hodnotenie.";
+"RateAppDescriptionLong" = "Pomôžte ostatným zistiť, či je Preukazy pre nich vhodný. Navštívte obchod s aplikáciami a pridajte hodnotenie.";
 "CreatedX" = "Vytvorené %1$@";
 "YourOrganizationPermissionsWereUpdatedRequeringYouToSetAMasterPassword" = "Povolenia vašej organizácie boli aktualizované, čo si vyžaduje nastavenie hlavného hesla.";
 "YourOrganizationRequiresYouToSetAMasterPassword" = "Vaša organizácia vyžaduje, aby ste nastavili hlavné heslo.";
@@ -672,7 +672,7 @@
 "LearnMoreAboutGeneratingSecureLoginCredentialsWithAGuidedTour" = "Ďalšie informácie o generovaní bezpečných prihlasovacích údajov získate pomocou prehliadky so sprievodcom.";
 "ExportVaultFilePwProtectInfo" = "Tento exportovaný súbor bude chránený heslom a na dešifrovanie bude potrebné heslo súboru.";
 "IntroCarouselPage1Title" = "Bezpečnosť na prvom mieste";
-"IntroCarouselPage1Message" = "Ukladajte prihlasovacie údaje, karty a identity do zabezpečeného trezoru. Multipass používa šifrovanie s nulovou znalosťou od začiatku do konca na ochranu toho, čo je pre vás dôležité.";
+"IntroCarouselPage1Message" = "Ukladajte prihlasovacie údaje, karty a identity do zabezpečeného trezoru. Preukazy používa šifrovanie s nulovou znalosťou od začiatku do konca na ochranu toho, čo je pre vás dôležité.";
 "IntroCarouselPage2Title" = "Rýchle a jednoduché prihlásenie";
 "IntroCarouselPage2Message" = "Nastavte si odomykanie biometrickými údajmi a automatické vypĺňanie na prihlasovanie do účtov bez zadávania jediného písmena.";
 "IntroCarouselPage3Title" = "Posuňte prihlasovanie na vyššiu úroveň";
@@ -711,7 +711,7 @@
 "MasterPasswordRequired" = "Hlavné heslo (povinné)";
 "RetypeMasterPasswordRequired" = "Opätovne zadajte hlavné heslo (povinné)";
 "RetypeNewMasterPasswordRequired" = "Opätovne zadajte nové hlavné heslo (povinné)";
-"BitwardenCannotResetALostOrForgottenMasterPassword" = "Multipass nemôže obnoviť stratené alebo zabudnuté hlavné heslo.";
+"BitwardenCannotResetALostOrForgottenMasterPassword" = "Preukazy nemôže obnoviť stratené alebo zabudnuté hlavné heslo.";
 "LearnAboutWaysToPreventAccountLockout" = "Prečítajte si o spôsoboch, ako zabrániť zablokovaniu účtu";
 "RestartRegistration" = "Zopakovať registráciu";
 "Expired" = "Exspirované";
@@ -729,8 +729,8 @@
 "ErrorConnectingWithTheDuoServiceUseADifferentTwoStepLoginMethodOrContactDuoForAssistance" = "Chyba pri pripájaní k službe Duo. Použite inú metódu dvojstupňového prihlásenia alebo kontaktujte Duo a požiadajte o pomoc.";
 "ThePreAuthUrlsCouldNotBeLoadedToStartTheAccountCreation" = "Predbežnú autorizácia adries URL sa nepodarilo načítať na spustenie vytvárania účtu.";
 "FromYourDeviceSettingsToggleOnAutoFillPasswordsAndPasskeys" = "V nastavenia zariadenia **zapnite automatické vypĺňanie hesiel a prístupových kľúčov.**";
-"ToggleOffICloudToMakeBitwardenYourDefaultAutoFillSource" = "**Vypnite iCloud Kľúčenku**, aby bol Multipass predvoleným zdrojom automatického vypĺňania.";
-"ToggleOnBitwardenToUseYourSavedPasswordsToLogIntoYourAccounts" = "**Zapnite Multipass**, aby ste mohli používať uložené heslá na prihlasovanie do účtov.";
+"ToggleOffICloudToMakeBitwardenYourDefaultAutoFillSource" = "**Vypnite iCloud Kľúčenku**, aby bol Preukazy predvoleným zdrojom automatického vypĺňania.";
+"ToggleOnBitwardenToUseYourSavedPasswordsToLogIntoYourAccounts" = "**Zapnite Preukazy**, aby ste mohli používať uložené heslá na prihlasovanie do účtov.";
 "TurnOnAutoFill" = "Zapnúť automatické vypĺňanie";
 "UseAutoFillToLogIntoYourAccountsWithASingleTap" = "Pomocou automatického vypĺňania sa prihláste do svojich účtov jediným ťuknutím.";
 "NeedHelpCheckOutAutofillHelp" = "Potrebujete pomoc? Pozrite si **[pomocník pre automatické vyplňovanie](%1$@)**";
@@ -740,7 +740,7 @@
 "ContinueToBitwarden" = "Prejsť do Multipassu";
 "BackToSettings" = "Späť do nastavení";
 "YoureAllSet" = "Všetko je nastavené!";
-"AutoFillActivatedDescriptionLong" = "Na prihlasovanie do aplikácií a webových lokalít pomocou uložených hesiel môžete teraz používať automatické vypĺňanie. Teraz môžete preskúmať všetko ostatné, čo Multipass ponúka.";
+"AutoFillActivatedDescriptionLong" = "Na prihlasovanie do aplikácií a webových lokalít pomocou uložených hesiel môžete teraz používať automatické vypĺňanie. Teraz môžete preskúmať všetko ostatné, čo Preukazy ponúka.";
 "GetStarted" = "Začať";
 "Dismiss" = "Zatvoriť";
 "SaveAndProtectYourData" = "Uložiť a ochrániť vaše údaje";
@@ -789,9 +789,9 @@
 "YoullDeleteThisFileAfterImportIsComplete" = "Tento súbor odstráňte po dokončení importu.";
 "NeedHelpCheckOutImportHelp" = "Potrebujete pomoc? Pozrite si **[pomocník pre importovanie](%1$@)**";
 "OnYourComputerOpenANewBrowserTabAndGoTo" = "Na počítači otvorte novú kartu prehliadača a **prejdite na %1$@**.";
-"LogInToTheBitwardenWebApp" = "**Prihláste sa do webovej aplikácie Multipass**";
+"LogInToTheBitwardenWebApp" = "**Prihláste sa do webovej aplikácie Preukazy**";
 "ImportLoginsToBitwarden" = "Importovať prihlasovacie údaje do Multipassu";
-"InTheBitwardenNavigationFindTheToolsOptionAndSelectImportData" = "V navigácii aplikácie Multipass **nájdite možnosť Nástroje** a **vyberte možnosť Import údajov**";
+"InTheBitwardenNavigationFindTheToolsOptionAndSelectImportData" = "V navigácii aplikácie Preukazy **nájdite možnosť Nástroje** a **vyberte možnosť Import údajov**";
 "FillOutTheFormAndImportYourSavedPasswordFile" = "Vyplňte formulár a **importujte uložený súbor s heslami.**";
 "SelectImportDataInTheWebAppThenDoneToFinishSyncing" = "**Vyberte údaje na importovanie** vo webovej aplikácii, potom **Hotovo** na ukončenie synchronizácie.";
 "ForYourSecurityBeSureToDeleteYourSavedPasswordFile" = "V záujme vašej bezpečnosti nezabudnite **odstrániť uložený súbor s heslami.**";
@@ -818,7 +818,7 @@
 "NoAccountFoundPleaseLogInAgainIfYouContinueToSeeThisError" = "Nenašiel sa žiadny účet. Ak sa táto chyba bude naďalej zobrazovať, prihláste sa znova.";
 "ImportError" = "Chyba importu";
 "NoLoginsWereImported" = "Neboli importované žiadne prihlasovacie údaje";
-"ThisIsNotARecognizedServerDescriptionLong" = "Toto nie je známy Multipass server. Možno bude potrebné overiť si to u svojho poskytovateľa alebo aktualizovať server.";
+"ThisIsNotARecognizedServerDescriptionLong" = "Toto nie je známy Preukazy server. Možno bude potrebné overiť si to u svojho poskytovateľa alebo aktualizovať server.";
 "LoginsImported" = "Prihlasovacie údaje boli importované";
 "RememberToDeleteYourImportedPasswordFileFromYourComputer" = "Nezabudnite z počítača odstrániť importovaný súbor s heslami.";
 "SomethingWentWrong" = "Niečo sa pokazilo";
@@ -888,7 +888,7 @@
 "EnableTemporaryLoggingDescriptionLong" = "Povoľte dočasné logovanie na zhromažďovanie a kontrolu logov lokálne. Ak je povolené, stav aplikácií a sieťové volania môžu byť zaznamenávané – ale nikdy citlivé informácie o trezore.";
 "ToGetStartedSetALoggingDurationDescriptionLong" = "Ak chcete začať, nastavte trvanie logovania. Po uplynutí tejto doby sa logovanie automaticky vypne, čím získate čas na zachytenie činnosti pri reprodukovaní prípadných problémov.";
 "LoggingDuration" = "Trvanie logovania";
-"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Logy sa po 30 dňoch automaticky odstránia. Multipass má prístup k údajom logovania len keď ich zdieľate.";
+"LogsWillBeAutomaticallyDeletedAfter30DaysDescriptionLong" = "Logy sa po 30 dňoch automaticky odstránia. Preukazy má prístup k údajom logovania len keď ich zdieľate.";
 "ForDetailsOnWhatIsAndIsntLoggedVisitTheBitwardenHelpCenter" = "Pre viac informácií, čo je a nie je logované, navštívte **[Centrum pomoci Bitwarden](%1$@)**.";
 "ShowMore" = "Zobraziť viac";
 "ShowLess" = "Zobraziť menej";
@@ -919,7 +919,7 @@
 "KeyConnectorConfirmDomainWithAdmin" = "Potvrďte u správcu organizácie nižšie uvedenú doménu.\n\nDoména Key Connectora:\n%1$@";
 "DoYouReallyWantToDeleteThisLog" = "Naozaj chcete odstrániť tento log?";
 "DoYouReallyWantToDeleteAllRecordedLogs" = "Naozaj chcete odstrániť všetky zaznamenané logy?";
-"ThisAccountWillSoonBeDeletedLogInAtXToContinueUsingBitwarden" = "Tento účet bude čoskoro odstránený. Prihláste sa na %1$@ a pokračujte v používaní Multipass.";
+"ThisAccountWillSoonBeDeletedLogInAtXToContinueUsingBitwarden" = "Tento účet bude čoskoro odstránený. Prihláste sa na %1$@ a pokračujte v používaní Preukazy.";
 "AppSettings" = "Nastavenia aplikácie";
 "ViewFileSend" = "Zobraziť súborový Send";
 "ViewTextSend" = "Zobraziť textový Send";
@@ -942,7 +942,7 @@
 "LastEdited" = "Naposledy upravené: %1$@";
 "PasswordLastUpdated" = "Naposledy upravené heslo: %1$@";
 "DecryptionError" = "Chyba dešifrovania";
-"BitwardenCouldNotDecryptThisVaultItemDescriptionLong" = "Multipass nedokázal dešifrovať túto položku trezoru. Skopírujte a zdieľajte toto hlásenie o chybe s oddelením Customer Success, aby ste zabránili ďalšej strate údajov.";
+"BitwardenCouldNotDecryptThisVaultItemDescriptionLong" = "Preukazy nedokázal dešifrovať túto položku trezoru. Skopírujte a zdieľajte toto hlásenie o chybe s oddelením Customer Success, aby ste zabránili ďalšej strate údajov.";
 "CopyErrorReport" = "Kopírovať hlásenie o chybe";
 "ErrorCannotDecrypt" = "[chyba: nedá sa dešifrovať]";
 "AccountsSyncedFromBitwardenApp" = "Účty sú synchronizované s apkou Bitwarden";
@@ -1000,7 +1000,7 @@
 "Skip" = "Preskočiť";
 "Steam" = "Steam";
 "StoreAllOfYourLoginsAndSyncVerificationCodesDirectlyWithTheAuthenticatorApp" = "Ukladajte všetky svoje prihlasovacie údaje a synchronizujte overovacie kódy priamo s aplikáciou Authenticator.";
-"SyncWithBrowserDescriptionLong" = "Ak sa chcete pripojiť k %1$@, synchronizujte svoj predvolený prehliadač s mobilnou aplikáciou Multipass. Po otvorení prehliadača sa prihláste, ak budete vyzvaní. Po dokončení synchronizácie budete presmerovaný do tejto aplikácie.";
+"SyncWithBrowserDescriptionLong" = "Ak sa chcete pripojiť k %1$@, synchronizujte svoj predvolený prehliadač s mobilnou aplikáciou Preukazy. Po otvorení prehliadača sa prihláste, ak budete vyzvaní. Po dokončení synchronizácie budete presmerovaný do tejto aplikácie.";
 "SyncWithBitwardenApp" = "Synchronizovať s apkou Bitwarden";
 "SyncWithBrowser" = "Synchronizácia s prehliadačom";
 "SyncWithTheBitwardenApp" = "Synchronizovať s apkou Bitwarden";
@@ -1016,7 +1016,7 @@
 "SelectAccount" = "Vyberte účet";
 /* The header for the account switcher sheet. This is always plural (maximally so) if applicable regardless of the number of accounts being displayed. */
 "Accounts" = "Účty";
-"UriMatchDetectionControlsHowBitwardenIdentifiesAutofillSuggestions" = "Zisťovanie zhody URI ovláda, ako Multipass identifikuje návrhy na automatické vypĺňanie.";
+"UriMatchDetectionControlsHowBitwardenIdentifiesAutofillSuggestions" = "Zisťovanie zhody URI ovláda, ako Preukazy identifikuje návrhy na automatické vypĺňanie.";
 "StartsWithIsAnAdvancedOptionWithIncreasedRiskOfExposingCredentials" = "\"Začína na\" je rozšírená možnosť so zvýšeným rizikom odhalenia prihlasovacích údajov.";
 "RegularExpressionIsAnAdvancedOptionWithIncreasedRiskOfExposingCredentials" = "\"Regulárny výraz\" je pokročilá možnosť so zvýšeným rizikom odhalenia prihlasovacích údajov, ak sa použije nesprávne.";
 "StartsWithAdvanced" = "Začína na (pokročilé)";
@@ -1043,7 +1043,7 @@
 "ContactYourAdminToRegainAccess" = "Ak chcete obnoviť prístup, obráťte sa na správcu.";
 "LeaveX" = "Opustiť %1$@";
 "YouLeftTheOrganization" = "Opustili ste organizáciu";
-"ItemTransferRequiresMainAppDescriptionLong" = "Organizácia žiada o vlastníctvo vašich osobných položiek. Otvorte hlavnú aplikáciu Multipass, aby ste túto žiadosť skontrolovali a dokončili.";
+"ItemTransferRequiresMainAppDescriptionLong" = "Organizácia žiada o vlastníctvo vašich osobných položiek. Otvorte hlavnú aplikáciu Preukazy, aby ste túto žiadosť skontrolovali a dokončili.";
 "ThisSettingIsManagedByYourOrganization" = "Toto nastavenie spravuje vaša organizácia.";
 "YourOrganizationHasSetTheMaximumSessionTimeoutToX" = "Vaša organizácia nastavila maximálny časový limit relácie na %1$@.";
 "YourOrganizationHasSetTheDefaultSessionTimeoutToNever" = "Vaša organizácia nastavila predvolený časový limit relácie na [%1$s].";
@@ -1101,7 +1101,7 @@
 "MasterPasswordUnlockCleared" = "masterPasswordUnlock vymazané.";
 "SsoCookiesCleared" = "Cookies SSO vymazané";
 "YourRequestWasInterruptedBecauseTheAppNeededToReAuthenticatePleaseTryAgain" = "Vaša žiadosť bola prerušená, pretože aplikácia musela znovu overiť vašu identitu. Skúste to znova.";
-"AutofillWithBitwardenDescriptionLong" = "Multipass vám môže navrhovať heslá a ďalšie prihlasovacie údaje pri prihlasovaní do aplikácií a na webové stránky.";
+"AutofillWithBitwardenDescriptionLong" = "Preukazy vám môže navrhovať heslá a ďalšie prihlasovacie údaje pri prihlasovaní do aplikácií a na webové stránky.";
 "LearnMoreAboutAutofill" = "Viac informácií o automatickom vypĺňaní";
 "TurnOnNow" = "Zapnúť teraz";
 "AcceptTransfer" = "Prijať prenos";
